@@ -1,0 +1,32 @@
+@model SupplyDetailViewModel
+@{
+    ViewData["Title"] = "Chi tiết vật tư";
+}
+
+<h2>@Model.Name</h2>
+<hr />
+<div class="row">
+    <div class="col-md-8">
+        <ul class="list-group">
+            <li class="list-group-item"><strong>SKU:</strong> @Model.Sku</li>
+            <li class="list-group-item"><strong>Nhóm:</strong> @Model.Category</li>
+            <li class="list-group-item"><strong>Nhà cung cấp:</strong> @Model.Supplier</li>
+            <li class="list-group-item"><strong>Đơn giá:</strong> @Model.PriceText</li>
+            <li class="list-group-item"><strong>Tổng giá trị tồn:</strong> @Model.InventoryValueText</li>
+            <li class="list-group-item"><strong>Cập nhật lúc:</strong> @Model.LastUpdatedText</li>
+        </ul>
+    </div>
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Kiểm soát kho</h5>
+                <p>Trạng thái: <span class="@Model.StockStatusClass">@Model.StockStatus</span></p>
+                <p>Số lượng: <strong>@Model.Quantity</strong> / Tối thiểu: @Model.MinStock</p>
+                <div class="alert alert-info">
+                    @Model.ReorderSuggestion
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<a href="/Supplies" class="btn btn-secondary mt-3">Quay lại danh sách</a>

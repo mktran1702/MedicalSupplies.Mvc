@@ -1,0 +1,55 @@
+<form method="get" action="/Supplies" class="row g-3 mb-4">
+    <div class="col-md-5">
+        <input type="text" name="searchTerm" class="form-control" placeholder="Nhập tên vật tư hoặc mã SKU..." value="@ViewData["CurrentSearch"]" />
+    </div>
+    <div class="col-md-4">
+        <select name="category" class="form-select">
+            <option value="">-- Tất cả nhóm vật tư --</option>
+            @foreach (var cat in ViewData["Categories"] as List<string> ?? new())
+            {
+                <!option value="@cat" @(cat == ViewData["CurrentCategory"]?.ToString() ? "selected" : "")>@cat</!option>
+            }
+        </select>
+    </div>
+    <div class="col-md-3">
+        <button type="submit" class="btn btn-primary w-100">Tìm kiếm & Lọc</button>
+    </div>
+</form>
+
+@model List<SupplyListItemViewModel>
+@{
+    ViewData["Title"] = "Danh mục vật tư";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Quản lý vật tư y tế</h2>
+    <a href="/Supplies/Stats" class="btn btn-primary">Xem thống kê</a>
+</div>
+
+<table class="table table-bordered table-hover">
+    <thead class="table-light">
+        <tr>
+            <th>Mã VT</th>
+            <th>Tên vật tư</th>
+            <th>Nhóm</th>
+            <th>Đơn giá</th>
+            <th>Tồn kho</th>
+            <th>Trạng thái</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Sku</td>
+                <td>@item.Name</td>
+                <td>@item.Category</td>
+                <td>@item.PriceText</td>
+                <td>@item.Quantity</td>
+                <td><span class="@item.StockStatusClass">@item.StockStatus</span></td>
+                <td><a href="/Supplies/Detail/@item.Id" class="btn btn-sm btn-outline-info">Chi tiết</a></td>
+            </tr>
+        }
+    </tbody>
+</table>

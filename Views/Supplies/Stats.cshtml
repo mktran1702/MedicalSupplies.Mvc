@@ -1,0 +1,43 @@
+@model SupplyStatsViewModel
+@{
+    ViewData["Title"] = "Thống kê tồn kho";
+}
+
+<h2 class="mb-4">Báo cáo tổng quan vật tư</h2>
+
+<div class="row mb-4">
+    <div class="col-md-4">
+        <div class="card bg-light text-center p-3">
+            <h3>@Model.TotalSupplies</h3>
+            <span>Tổng loại vật tư</span>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-success text-white text-center p-3">
+            <h3>@Model.TotalQuantity</h3>
+            <span>Tổng sản phẩm lưu kho</span>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-primary text-white text-center p-3">
+            <h3>@Model.TotalInventoryValueText</h3>
+            <span>Tổng giá trị tồn kho</span>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="alert alert-warning">
+            <h4>Cảnh báo nhập hàng</h4>
+            <p>Có <strong>@Model.NeedReorderCount</strong> loại vật tư chạm ngưỡng tối thiểu.</p>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="alert alert-danger">
+            <h4>Hết hàng</h4>
+            <p>Có <strong>@Model.OutOfStockCount</strong> loại vật tư đã cạn kiệt kho.</p>
+        </div>
+    </div>
+</div>
+<a href="/Supplies" class="btn btn-secondary">Quay lại danh sách</a>
