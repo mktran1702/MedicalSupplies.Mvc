@@ -1,0 +1,55 @@
+@model SupplySearchViewModel
+@{
+    ViewData["Title"] = "Search Medical Supplies";
+}
+
+<div class="page-header">
+    <div>
+        <h2 class="page-title">Search Medical Supplies</h2>
+        <p class="page-description">Tìm kiếm vật tư y tế theo mã vật tư, tên, nhóm vật tư, nhà cung cấp và giá tối thiểu.</p>
+    </div>
+</div>
+
+<div class="search-panel">
+    <form asp-controller="Supplies" asp-action="Search" method="get">
+        <div class="form-row">
+            <div class="form-group">
+                <label>Từ khóa</label>
+                <input asp-for="Keyword" class="form-control" placeholder="SKU, tên vật tư, nhóm vật tư..." />
+            </div>
+
+            <div class="form-group">
+                <label>Giá tối thiểu</label>
+                <input asp-for="MinPrice" class="form-control" placeholder="50000" />
+            </div>
+
+            <div class="form-group">
+                <label>Sắp xếp theo giá</label>
+                <select asp-for="Sort" class="form-control">
+                    <option value="">Mặc định</option>
+                    <option value="price_asc">Giá tăng dần</option>
+                    <option value="price_desc">Giá giảm dần</option>
+                </select>
+            </div>
+        </div>
+
+        <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+            <button type="submit" class="btn">Search</button>
+            <a asp-controller="Supplies" asp-action="Search" class="btn btn-secondary">Reset</a>
+            <span style="margin-left: auto; color: #64748b;">
+                Tìm thấy <strong>@Model.Supplies.Count</strong> vật tư phù hợp.
+            </span>
+        </div>
+    </form>
+</div>
+
+@if (Model.Supplies.Any())
+{
+    <partial name="_SupplySearchResultTable" model="Model.Supplies" />
+}
+else
+{
+    <div class="warning-box">
+        Không tìm thấy vật tư phù hợp. Vui lòng thử từ khóa khác.
+    </div>
+}

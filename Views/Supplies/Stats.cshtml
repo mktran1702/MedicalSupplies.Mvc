@@ -1,43 +1,37 @@
-@model SupplyStatsViewModel
+@model MedicalSupplies.Mvc.ViewModels.SupplyStatsViewModel
 @{
     ViewData["Title"] = "Thống kê tồn kho";
 }
 
-<h2 class="mb-4">Báo cáo tổng quan vật tư</h2>
+<div class="page-header">
+    <h2 class="page-title">Báo cáo tổng quan vật tư</h2>
+</div>
 
-<div class="row mb-4">
-    <div class="col-md-4">
-        <div class="card bg-light text-center p-3">
-            <h3>@Model.TotalSupplies</h3>
-            <span>Tổng loại vật tư</span>
-        </div>
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-number">@Model.TotalSupplies</div>
+        <div class="stat-label">Tổng loại vật tư</div>
     </div>
-    <div class="col-md-4">
-        <div class="card bg-success text-white text-center p-3">
-            <h3>@Model.TotalQuantity</h3>
-            <span>Tổng sản phẩm lưu kho</span>
-        </div>
+    
+    <div class="stat-card">
+        <div class="stat-number">@Model.TotalQuantity</div>
+        <div class="stat-label">Tổng sản phẩm lưu kho</div>
     </div>
-    <div class="col-md-4">
-        <div class="card bg-primary text-white text-center p-3">
-            <h3>@Model.TotalInventoryValueText</h3>
-            <span>Tổng giá trị tồn kho</span>
-        </div>
+    
+    <div class="stat-card">
+        <div class="stat-number" style="color: #10b981;">@Model.TotalInventoryValueText</div>
+        <div class="stat-label">Tổng giá trị tồn kho</div>
     </div>
 </div>
 
-<div class="row">
-    <div class="col-md-6">
-        <div class="alert alert-warning">
-            <h4>Cảnh báo nhập hàng</h4>
-            <p>Có <strong>@Model.NeedReorderCount</strong> loại vật tư chạm ngưỡng tối thiểu.</p>
-        </div>
-    </div>
-    <div class="col-md-6">
-        <div class="alert alert-danger">
-            <h4>Hết hàng</h4>
-            <p>Có <strong>@Model.OutOfStockCount</strong> loại vật tư đã cạn kiệt kho.</p>
-        </div>
-    </div>
+<div class="alert-box alert-warning">
+    <strong>Cảnh báo nhập hàng:</strong> Có <span style="font-size: 18px; font-weight:700;">@Model.NeedReorderCount</span> loại vật tư đã chạm ngưỡng tối thiểu cần bổ sung ngay.
 </div>
-<a href="/Supplies" class="btn btn-secondary">Quay lại danh sách</a>
+
+<div class="alert-box alert-danger">
+    <strong>Hết hàng nguy cấp:</strong> Có <span style="font-size: 18px; font-weight:700;">@Model.OutOfStockCount</span> loại vật tư đã cạn kiệt hoàn toàn.
+</div>
+
+<div class="mt-3">
+    <a class="btn btn-secondary" asp-controller="Supplies" asp-action="Index">Quay lại danh sách</a>
+</div>

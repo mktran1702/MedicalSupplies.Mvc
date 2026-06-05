@@ -1,0 +1,111 @@
+@model SupplyCreateViewModel
+
+@{
+ViewData["Title"] = "Create Medical Supply";
+}
+
+<div class="page-header">
+
+<div>
+    <h2 class="page-title">Create Medical Supply</h2>
+    <p class="page-description">
+        Thêm vật tư y tế mới vào hệ thống quản lý kho.
+    </p>
+</div>
+
+<a asp-controller="Supplies"
+   asp-action="Index"
+   class="btn btn-secondary">
+    Back To List
+</a>
+
+</div>
+
+<div class="form-layout">
+
+<form class="form-box"
+      asp-controller="Supplies"
+      asp-action="Create"
+      method="post">
+
+    @Html.AntiForgeryToken()
+
+    <div asp-validation-summary="All"
+         class="validation-box">
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Sku"></label>
+        <input asp-for="Sku"
+               class="form-control"
+               placeholder="VD: MS-001" />
+        <span asp-validation-for="Sku"
+              class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name"
+               class="form-control"
+               placeholder="VD: Surgical Mask" />
+        <span asp-validation-for="Name"
+              class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Category"></label>
+        <input asp-for="Category"
+               class="form-control"
+               placeholder="VD: Protective Equipment" />
+        <span asp-validation-for="Category"
+              class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Supplier"></label>
+        <input asp-for="Supplier"
+               class="form-control"
+               placeholder="VD: Vinamed" />
+        <span asp-validation-for="Supplier"
+              class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="UnitPrice"></label>
+        <input asp-for="UnitPrice"
+               class="form-control" />
+        <span asp-validation-for="UnitPrice"
+              class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Quantity"></label>
+        <input asp-for="Quantity"
+               class="form-control" />
+        <span asp-validation-for="Quantity"
+              class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="MinStock"></label>
+        <input asp-for="MinStock"
+               class="form-control" />
+        <span asp-validation-for="MinStock"
+              class="text-danger"></span>
+    </div>
+
+    <button class="btn"
+            type="submit">
+        Save Medical Supply
+    </button>
+
+</form>
+
+</div>
+
+@section Scripts
+{
+@{
+await Html.RenderPartialAsync("_ValidationScriptsPartial");
+}
+}

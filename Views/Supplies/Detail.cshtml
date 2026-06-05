@@ -3,30 +3,31 @@
     ViewData["Title"] = "Chi tiết vật tư";
 }
 
-<h2>@Model.Name</h2>
-<hr />
+<div class="page-header">
+    <h2 class="page-title">@Model.Name</h2>
+</div>
+
 <div class="row">
     <div class="col-md-8">
         <ul class="list-group">
-            <li class="list-group-item"><strong>SKU:</strong> @Model.Sku</li>
-            <li class="list-group-item"><strong>Nhóm:</strong> @Model.Category</li>
-            <li class="list-group-item"><strong>Nhà cung cấp:</strong> @Model.Supplier</li>
-            <li class="list-group-item"><strong>Đơn giá:</strong> @Model.PriceText</li>
-            <li class="list-group-item"><strong>Tổng giá trị tồn:</strong> @Model.InventoryValueText</li>
-            <li class="list-group-item"><strong>Cập nhật lúc:</strong> @Model.LastUpdatedText</li>
+            <li class="list-group-item"><strong>SKU:</strong> <span>@Model.Sku</span></li>
+            <li class="list-group-item"><strong>Nhóm:</strong> <span>@Model.Category</span></li>
+            <li class="list-group-item"><strong>Nhà cung cấp:</strong> <span>@Model.Supplier</span></li>
+            <li class="list-group-item"><strong>Đơn giá:</strong> <span>@Model.PriceText</span></li>
+            <li class="list-group-item"><strong>Tổng giá trị tồn:</strong> <span>@Model.InventoryValueText</span></li>
+            <li class="list-group-item"><strong>Cập nhật lúc:</strong> <span>@Model.LastUpdatedText</span></li>
         </ul>
     </div>
     <div class="col-md-4">
-        <div class="card shadow-sm">
-            <div class="card-body">
-                <h5 class="card-title">Kiểm soát kho</h5>
-                <p>Trạng thái: <span class="@Model.StockStatusClass">@Model.StockStatus</span></p>
-                <p>Số lượng: <strong>@Model.Quantity</strong> / Tối thiểu: @Model.MinStock</p>
-                <div class="alert alert-info">
-                    @Model.ReorderSuggestion
-                </div>
+        <div class="card">
+            <h5 class="card-title">Kiểm soát kho</h5>
+            <p style="margin-bottom: 10px;">Trạng thái: <span class="@Model.StockStatusClass">@Model.StockStatus</span></p>
+            <p style="margin-bottom: 15px;">Số lượng: <strong>@Model.Quantity</strong> / Tối thiểu: @Model.MinStock</p>
+            <div class="alert alert-info">
+                @Model.ReorderSuggestion
             </div>
         </div>
     </div>
 </div>
-<a href="/Supplies" class="btn btn-secondary mt-3">Quay lại danh sách</a>
+
+<a asp-controller="Supplies" asp-action="Index" class="btn btn-secondary mt-3">Quay lại danh sách</a>

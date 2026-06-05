@@ -23,7 +23,7 @@ app.UseStaticFiles();
 app.UseRouting();
 app.UseAuthorization();
 
-// 4. Định tuyến mặc định trỏ về trang chủ giới thiệu bài toán
+// 4. Định tuyến mặc định trỏ về trang chủ
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");

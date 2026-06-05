@@ -87,6 +87,56 @@ public class SuppliesController : Controller
         return NotFound("Đây là trang 404 demo.");
     }
 
+    [HttpGet]
+    public IActionResult Search(
+        string? keyword,
+        decimal? minPrice,
+        string? sort)
+    {
+        var supplies = _service
+            .Search(keyword, minPrice, sort)
+            .Select(MapToListItem)
+            .ToList();
+
+        var vm = new SupplySearchViewModel
+        {
+            Keyword = keyword ?? "",
+            MinPrice = minPrice,
+            Sort = sort ?? "",
+            Supplies = supplies
+        };
+
+        return View(vm);
+    }
+
+    [HttpGet]
+    public IActionResult Create()
+    {
+        return View(new SupplyCreateViewModel
+        {
+            Quantity = 1,
+            MinStock = 1
+        });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public IActionResult Create(
+        SupplyCreateViewModel model)
+    {
+        if (!ModelState.IsValid)
+        {
+            return View(model);
+        }
+
+        _service.Create(model);
+
+        TempData["SuccessMessage"]
+            = "Đã thêm vật tư thành công.";
+
+        return RedirectToAction(nameof(Index));
+    }
+
     // --- Private Mappers ---
     private static SupplyListItemViewModel MapToListItem(Supply s) => new()
     {

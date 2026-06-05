@@ -1,0 +1,52 @@
+@model List<SupplyListItemViewModel>
+
+<table class="supply-table">
+
+<thead>
+    <tr>
+        <th>SKU</th>
+        <th>Name</th>
+        <th>Category</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>Status</th>
+        <th></th>
+    </tr>
+</thead>
+
+<tbody>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+
+            <td>@item.Sku</td>
+
+            <td>@item.Name</td>
+
+            <td>@item.Category</td>
+
+            <td>@item.PriceText</td>
+
+            <td>@item.Quantity</td>
+
+            <td>
+                <span class="badge @item.StockStatusClass">
+                    @item.StockStatus
+                </span>
+            </td>
+
+            <td>
+                <a asp-controller="Supplies"
+                   asp-action="Detail"
+                   asp-route-id="@item.Id">
+                    View
+                </a>
+            </td>
+
+        </tr>
+    }
+
+</tbody>
+
+</table>

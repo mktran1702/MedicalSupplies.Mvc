@@ -28,4 +28,80 @@ public class SupplyService
             NeedReorderCount = _supplies.Count(s => s.Quantity > 0 && s.Quantity <= s.MinStock)
         };
     }
+    public IEnumerable<Supply> Search(
+    string? keyword,
+    decimal? minPrice,
+    string? sort)
+    {
+        var query = _supplies.AsEnumerable();
+
+
+        if (!string.IsNullOrWhiteSpace(keyword))
+        {
+            query = query.Where(s =>
+                s.Name.Contains(
+                    keyword,
+                    StringComparison.OrdinalIgnoreCase)
+
+                ||
+
+                s.Sku.Contains(
+                    keyword,
+                    StringComparison.OrdinalIgnoreCase)
+
+                ||
+
+                s.Category.Contains(
+                    keyword,
+                    StringComparison.OrdinalIgnoreCase)
+
+                ||
+
+                s.Supplier.Contains(
+                    keyword,
+                    StringComparison.OrdinalIgnoreCase));
+        }
+
+        if (minPrice.HasValue)
+        {
+            query = query.Where(
+                s => s.UnitPrice >= minPrice.Value);
+        }
+
+        if(sort == "price_asc")
+        {
+            query = query.OrderBy(
+                s => s.UnitPrice);
+        }
+        else if(sort == "price_desc")
+        {
+            query = query.OrderByDescending(
+                s => s.UnitPrice);
+        }
+
+        return query.ToList();
+
+    }
+    public Supply Create(
+    SupplyCreateViewModel model)
+    {
+        var newId = _supplies.Max(s => s.Id) + 1;
+
+        var supply = new Supply
+        {
+            Id = newId,
+            Sku = model.Sku,
+            Name = model.Name,
+            Category = model.Category,
+            Supplier = model.Supplier,
+            UnitPrice = model.UnitPrice,
+            Quantity = model.Quantity,
+            MinStock = model.MinStock,
+            LastUpdatedAt = DateTime.Now
+        };
+
+        _supplies.Add(supply);
+
+        return supply;
+    }
 }
