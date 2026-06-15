@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MedicalSupplies.Mvc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f9c1ad5bc1058dc5f01358f440f5645f7f85c29")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1eadf2194158dcbc43ab92459480bc95c9abc909")]
 [assembly: System.Reflection.AssemblyProductAttribute("MedicalSupplies.Mvc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MedicalSupplies.Mvc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
