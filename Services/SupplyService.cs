@@ -1,107 +1,140 @@
+using Microsoft.Extensions.Options;
 using MedicalSupplies.Mvc.Models;
+using MedicalSupplies.Mvc.Options;
+using MedicalSupplies.Mvc.Repositories;
 using MedicalSupplies.Mvc.ViewModels;
 
 namespace MedicalSupplies.Mvc.Services;
 
-public class SupplyService
+public class SupplyService : ISupplyService
 {
-    private readonly List<Supply> _supplies = new()
+    private readonly ISupplyRepository _repository;
+    private readonly AppSettings _settings;
+
+    public SupplyService(ISupplyRepository repository, IOptions<AppSettings> options)
     {
-        new Supply { Id = 1, Sku = "MED-GLO-01", Name = "Găng tay y tế", Category = "Bảo hộ", Supplier = "Tanaphar", UnitPrice = 50000, Quantity = 150, MinStock = 50, LastUpdatedAt = DateTime.Now },
-        new Supply { Id = 2, Sku = "MED-MSK-02", Name = "Khẩu trang N95", Category = "Bảo hộ", Supplier = "3M", UnitPrice = 25000, Quantity = 20, MinStock = 30, LastUpdatedAt = DateTime.Now },
-        new Supply { Id = 3, Sku = "MED-SYR-03", Name = "Bơm kim tiêm 5ml", Category = "Dụng cụ", Supplier = "Vinahoc", UnitPrice = 1500, Quantity = 0, MinStock = 100, LastUpdatedAt = DateTime.Now },
-        new Supply { Id = 4, Sku = "MED-ALC-04", Name = "Cồn sát trùng 70 độ", Category = "Hóa chất", Supplier = "Pharmacity", UnitPrice = 15000, Quantity = 80, MinStock = 20, LastUpdatedAt = DateTime.Now }
-    };
+        _repository = repository;
+        _settings = options.Value;
+    }
 
-    public IEnumerable<Supply> GetAll() => _supplies;
+    public IEnumerable<Supply> GetAll() => _repository.GetAllReadOnlyAsync().Result;
 
-    public Supply? GetById(int id) => _supplies.FirstOrDefault(s => s.Id == id);
+    public Supply? GetById(int id) => _repository.GetByIdAsync(id).Result;
 
     public SupplyStatsViewModel GetStats()
     {
+        var supplies =
+            _repository
+                .GetAllReadOnlyAsync()
+                .Result;
+
         return new SupplyStatsViewModel
         {
-            TotalSupplies = _supplies.Count,
-            TotalQuantity = _supplies.Sum(s => s.Quantity),
-            TotalInventoryValue = _supplies.Sum(s => s.UnitPrice * s.Quantity),
-            OutOfStockCount = _supplies.Count(s => s.Quantity <= 0),
-            NeedReorderCount = _supplies.Count(s => s.Quantity > 0 && s.Quantity <= s.MinStock)
+            TotalSupplies =
+                supplies.Count,
+
+            TotalQuantity =
+                supplies.Sum(x => x.Quantity),
+
+            TotalInventoryValue =
+                supplies.Sum(x =>
+                    x.UnitPrice * x.Quantity),
+
+            OutOfStockCount =
+                supplies.Count(x =>
+                    x.Quantity <= 0),
+
+            NeedReorderCount =
+                supplies.Count(x =>
+                    x.Quantity > 0 &&
+                    x.Quantity <= x.MinStock)
         };
     }
-    public IEnumerable<Supply> Search(
-    string? keyword,
-    decimal? minPrice,
-    string? sort)
-    {
-        var query = _supplies.AsEnumerable();
 
+    public IEnumerable<Supply> Search(string? keyword, decimal? minPrice, string? sort)
+    {
+        var supplies = _repository.GetAllReadOnlyAsync().Result.AsEnumerable();
 
         if (!string.IsNullOrWhiteSpace(keyword))
         {
-            query = query.Where(s =>
-                s.Name.Contains(
-                    keyword,
-                    StringComparison.OrdinalIgnoreCase)
-
-                ||
-
-                s.Sku.Contains(
-                    keyword,
-                    StringComparison.OrdinalIgnoreCase)
-
-                ||
-
-                s.Category.Contains(
-                    keyword,
-                    StringComparison.OrdinalIgnoreCase)
-
-                ||
-
-                s.Supplier.Contains(
-                    keyword,
-                    StringComparison.OrdinalIgnoreCase));
+            supplies = supplies.Where(s =>
+                s.Name.Contains(keyword, StringComparison.OrdinalIgnoreCase) ||
+                s.SupplyCode.Contains(keyword, StringComparison.OrdinalIgnoreCase) ||
+                s.Supplier.Contains(keyword, StringComparison.OrdinalIgnoreCase));
         }
 
-        if (minPrice.HasValue)
+        if (minPrice.HasValue) supplies = supplies.Where(s => s.UnitPrice >= minPrice.Value);
+
+        supplies = sort switch
         {
-            query = query.Where(
-                s => s.UnitPrice >= minPrice.Value);
-        }
+            "price_asc" => supplies.OrderBy(s => s.UnitPrice),
+            "price_desc" => supplies.OrderByDescending(s => s.UnitPrice),
+            _ => supplies
+        };
 
-        if(sort == "price_asc")
-        {
-            query = query.OrderBy(
-                s => s.UnitPrice);
-        }
-        else if(sort == "price_desc")
-        {
-            query = query.OrderByDescending(
-                s => s.UnitPrice);
-        }
-
-        return query.ToList();
-
+        return supplies.ToList();
     }
-    public Supply Create(
-    SupplyCreateViewModel model)
-    {
-        var newId = _supplies.Max(s => s.Id) + 1;
 
+    public Supply Create(SupplyCreateViewModel model)
+    {
         var supply = new Supply
         {
-            Id = newId,
-            Sku = model.Sku,
+            SupplyCode = model.Sku,
             Name = model.Name,
-            Category = model.Category,
             Supplier = model.Supplier,
             UnitPrice = model.UnitPrice,
             Quantity = model.Quantity,
             MinStock = model.MinStock,
-            LastUpdatedAt = DateTime.Now
+            LastUpdatedAt = DateTime.Now,
+            SupplyCategoryId = 1 // Default category
         };
 
-        _supplies.Add(supply);
-
+        _repository.AddAsync(supply).Wait();
+        _repository.SaveChangesAsync().Wait();
+        
         return supply;
     }
+
+    public async Task<List<SupplyListItemViewModel>> GetAllAsync()
+    {
+        var supplies = await _repository.GetAllReadOnlyAsync();
+        return supplies.Select(MapToList).ToList();
+    }
+
+    public async Task<SupplyDetailViewModel?> GetByIdAsync(int id)
+    {
+        var supply = await _repository.GetByIdAsync(id);
+        return supply == null ? null : MapToDetail(supply);
+    }
+
+    public async Task<List<SupplyListItemViewModel>> FilterAsync(int? categoryId, decimal? minPrice, decimal? maxPrice)
+    {
+        var supplies = await _repository.FilterAsync(categoryId, minPrice, maxPrice);
+        return supplies.Select(MapToList).ToList();
+    }
+
+    // --- Private Mappers ---
+    private static SupplyListItemViewModel MapToList(Supply s) => new()
+    {
+        Id = s.Id,
+        Name = s.Name,
+        Sku = s.SupplyCode,
+        Category = s.SupplyCategory?.Name ?? string.Empty,
+        UnitPrice = s.UnitPrice,
+        Quantity = s.Quantity,
+        MinStock = s.MinStock
+    };
+
+    private static SupplyDetailViewModel MapToDetail(Supply s) => new()
+    {
+        Id = s.Id,
+        Sku = s.SupplyCode,
+        Name = s.Name,
+        Category = s.SupplyCategory?.Name ?? string.Empty,
+        Supplier = s.Supplier,
+        UnitPrice = s.UnitPrice,
+        Quantity = s.Quantity,
+        MinStock = s.MinStock,
+        LastUpdatedAt = s.LastUpdatedAt
+    };
 }

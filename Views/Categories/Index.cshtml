@@ -1,0 +1,27 @@
+@model IEnumerable<MedicalSupplies.Mvc.Models.SupplyCategory>
+
+<h2>Supply Categories</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Category</th>
+            <th>Total Supplies</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+    @foreach(var category in Model)
+    {
+        <tr>
+            <td>@category.Name</td>
+
+            <td>
+                @category.Supplies.Count
+            </td>
+        </tr>
+    }
+
+    </tbody>
+</table>

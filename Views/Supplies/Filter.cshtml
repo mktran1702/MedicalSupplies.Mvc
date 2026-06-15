@@ -1,0 +1,69 @@
+@model MedicalSupplies.Mvc.ViewModels.SupplyFilterViewModel
+
+<h2>Filter Supplies</h2>
+
+<form method="get">
+
+    <div class="row">
+
+        <div class="col-md-3">
+
+            <input
+                name="minPrice"
+                class="form-control"
+                placeholder="Min Price" />
+
+        </div>
+
+        <div class="col-md-3">
+
+            <input
+                name="maxPrice"
+                class="form-control"
+                placeholder="Max Price" />
+
+        </div>
+
+        <div class="col-md-3">
+
+            <button
+                class="btn btn-primary">
+
+                Filter
+
+            </button>
+
+        </div>
+
+    </div>
+
+</form>
+
+<hr/>
+
+<table class="table table-striped">
+
+<thead>
+
+<tr>
+    <th>Name</th>
+    <th>Category</th>
+    <th>Price</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+@foreach(var item in Model.Supplies)
+{
+    <tr>
+        <td>@item.Name</td>
+        <td>@item.Category</td>
+        <td>@item.PriceText</td>
+    </tr>
+}
+
+</tbody>
+
+</table>

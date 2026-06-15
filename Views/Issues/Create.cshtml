@@ -1,0 +1,61 @@
+@model MedicalSupplies.Mvc.ViewModels.IssueCreateViewModel
+
+<div class="page-header">
+    <div>
+        <h2 class="page-title">
+            Xuất Vật Tư
+        </h2>
+
+        <p class="page-description">
+            Tạo phiếu xuất vật tư y tế
+        </p>
+    </div>
+</div>
+
+<form method="post">
+
+    <div asp-validation-summary="All"
+         class="alert alert-danger">
+    </div>
+
+    <div class="form-group">
+
+        <label class="form-label">
+            Vật tư
+        </label>
+
+        <select asp-for="SupplyId"
+                asp-items="ViewBag.Supplies"
+                class="form-control">
+        </select>
+
+    </div>
+
+    <div class="form-group">
+
+        <label class="form-label">
+            Số lượng xuất
+        </label>
+
+        <input asp-for="Quantity"
+               class="form-control" />
+
+        <span asp-validation-for="Quantity"
+              class="text-danger">
+        </span>
+
+    </div>
+
+    <button type="submit"
+            class="btn btn-primary">
+
+        Xuất vật tư
+
+    </button>
+
+</form>
+
+@section Scripts
+{
+    <partial name="_ValidationScriptsPartial" />
+}

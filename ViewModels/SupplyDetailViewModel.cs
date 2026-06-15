@@ -1,15 +1,36 @@
 namespace MedicalSupplies.Mvc.ViewModels;
 
-public class SupplyDetailViewModel : SupplyListItemViewModel
+public class SupplyDetailViewModel
 {
+    public int Id { get; set; }
+    public string Sku { get; set; } = string.Empty;
+    public string Name { get; set; } = string.Empty;
+    public string Category { get; set; } = string.Empty;
     public string Supplier { get; set; } = string.Empty;
+    public decimal UnitPrice { get; set; }
+    public int Quantity { get; set; }
+    public int MinStock { get; set; }
     public DateTime LastUpdatedAt { get; set; }
-    public string LastUpdatedText => LastUpdatedAt.ToString("dd/MM/yyyy HH:mm");
 
-    public string ReorderSuggestion => Quantity switch
+    public string InventoryValueText => $"{(UnitPrice * Quantity):N0} VNĐ";
+    public string LastUpdatedText => LastUpdatedAt.ToString("dd/MM/yyyy HH:mm");
+    public string PriceText => $"{UnitPrice:N0} VNĐ";
+
+    public string StockStatus => Quantity switch
     {
-        <= 0 => "Cảnh báo đỏ: Vật tư đã cạn kiệt, cần nhập khẩn cấp!",
-        _ when Quantity <= MinStock => $"Cần nhập thêm. Tồn kho đang ở mức {Quantity}, dưới mức an toàn ({MinStock}).",
-        _ => "Tồn kho an toàn, chưa cần nhập thêm."
+        <= 0 => "Out Of Stock",
+        var q when q <= MinStock => "Need Reorder",
+        _ => "Healthy Stock"
     };
+
+    public string StockStatusClass => Quantity switch
+    {
+        <= 0 => "badge bg-danger",
+        var q when q <= MinStock => "badge bg-warning",
+        _ => "badge bg-success"
+    };
+
+    public string ReorderSuggestion => Quantity <= MinStock 
+        ? $"Nên nhập thêm ít nhất {MinStock * 2 - Quantity}" 
+        : "Không cần nhập thêm";
 }

@@ -2,25 +2,36 @@
 
 <div class="product-card">
     <h3>@Model.Name</h3>
-    <p class="product-meta">SKU: @Model.Sku</p>
-    <p class="product-meta">Nhóm: @Model.Category</p>
-    <p class="product-price">@Model.PriceText</p>
-    <p>Số lượng tồn: <strong>@Model.Quantity</strong></p>
-    
-    @if (Model.StockStatus == "Còn hàng")
-    {
-        <span class="badge badge-success">@Model.StockStatus</span>
-    }
-    else if (Model.StockStatus == "Cần nhập thêm")
-    {
-        <span class="badge badge-warning">@Model.StockStatus</span>
-    }
-    else
-    {
-        <span class="badge badge-danger">@Model.StockStatus</span>
-    }
-    
+
+    <p class="product-meta">
+        SKU: @Model.Sku
+    </p>
+
+    <p class="product-meta">
+        Nhóm: @Model.Category
+    </p>
+
+    <p class="product-price">
+        @Model.PriceText
+    </p>
+
+    <p>
+        Số lượng tồn:
+        <strong>@Model.Quantity</strong>
+    </p>
+
+    <div class="mb-2">
+        <span class="badge @Model.StockStatusClass">
+            @Model.StockStatus
+        </span>
+    </div>
+
     <div class="card-actions">
-        <a class="btn btn-light" asp-controller="Supplies" asp-action="Detail" asp-route-id="@Model.Id">Xem chi tiết</a>
+        <a class="btn btn-light"
+           asp-controller="Supplies"
+           asp-action="Detail"
+           asp-route-id="@Model.Id">
+            Xem chi tiết
+        </a>
     </div>
 </div>

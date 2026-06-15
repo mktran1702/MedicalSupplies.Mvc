@@ -1,12 +1,22 @@
+using Microsoft.EntityFrameworkCore;
+using MedicalSupplies.Mvc.Data;
+using MedicalSupplies.Mvc.Options;
+using MedicalSupplies.Mvc.Repositories;
 using MedicalSupplies.Mvc.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// 1. Bắt buộc: Thêm dịch vụ MVC bao gồm cả bộ Render View
 builder.Services.AddControllersWithViews();
 
-// 2. Đăng ký Service xử lý dữ liệu ở dạng Singleton (In-Memory)
-builder.Services.AddSingleton<SupplyService>();
+builder.Services.Configure<AppSettings>(builder.Configuration.GetSection("AppSettings"));
+
+builder.Services.AddDbContext<MedicalSupplyDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+builder.Services.AddScoped<ISupplyRepository, SupplyRepository>();
+builder.Services.AddScoped<IIssueRepository, IssueRepository>();
+builder.Services.AddScoped<ISupplyService, SupplyService>();
+builder.Services.AddScoped<IIssueService, IssueService>();
 
 var app = builder.Build();
 
@@ -17,13 +27,11 @@ if (!app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-// 3. Bắt buộc: Cho phép ứng dụng đọc các file CSS/JS trong wwwroot (Tránh lỗi mất định dạng)
-app.UseStaticFiles(); 
+app.UseStaticFiles();
 
 app.UseRouting();
 app.UseAuthorization();
 
-// 4. Định tuyến mặc định trỏ về trang chủ
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");

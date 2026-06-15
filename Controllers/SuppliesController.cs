@@ -7,26 +7,24 @@ namespace MedicalSupplies.Mvc.Controllers;
 
 public class SuppliesController : Controller
 {
-    private readonly SupplyService _service;
+    private readonly ISupplyService _service;
 
-    public SuppliesController(SupplyService service)
+    public SuppliesController(ISupplyService service)
     {
         _service = service;
     }
 
-    // GET /Supplies?searchTerm=...&category=...
-    public IActionResult Index(string searchTerm, string category)
+    [HttpGet]
+    public IActionResult Index(string? searchTerm, string? category)
     {
-        var query = _service.GetAll();
+        var query = _service.GetAll().AsQueryable();
 
-        // Tìm kiếm theo tên hoặc mã SKU
         if (!string.IsNullOrEmpty(searchTerm))
         {
             query = query.Where(s => s.Name.Contains(searchTerm, StringComparison.OrdinalIgnoreCase) 
-                                || s.Sku.Contains(searchTerm, StringComparison.OrdinalIgnoreCase));
+                                  || s.Sku.Contains(searchTerm, StringComparison.OrdinalIgnoreCase));
         }
 
-        // Lọc theo nhóm vật tư
         if (!string.IsNullOrEmpty(category))
         {
             query = query.Where(s => s.Category == category);
@@ -34,75 +32,61 @@ public class SuppliesController : Controller
 
         var viewModels = query.Select(s => new SupplyListItemViewModel
         {
-            Id = s.Id, Sku = s.Sku, Name = s.Name, Category = s.Category,
-            UnitPrice = s.UnitPrice, Quantity = s.Quantity, MinStock = s.MinStock
+            Id = s.Id, 
+            Sku = s.Sku, 
+            Name = s.Name, 
+            Category = s.Category,
+            UnitPrice = s.UnitPrice, 
+            Quantity = s.Quantity, 
+            MinStock = s.MinStock
         }).ToList();
 
-        // Truyền dữ liệu tìm kiếm ngược lại View để giữ bộ lọc trên UI
         ViewData["CurrentSearch"] = searchTerm;
         ViewData["CurrentCategory"] = category;
-    
-        // Lấy danh sách nhóm duy nhất để làm dropdown chọn lọc
         ViewData["Categories"] = _service.GetAll().Select(s => s.Category).Distinct().ToList();
 
         return View(viewModels);
     }
 
-    // 2. GET: /Supplies/Detail/1
+    [HttpGet]
     public IActionResult Detail(int id)
     {
         var supply = _service.GetById(id);
-        if (supply == null) return NotFound("Vật tư không tồn tại trong hệ thống."); // Trả về 404
+        if (supply == null) return NotFound("Vật tư không tồn tại trong hệ thống.");
         
         return View(MapToDetail(supply));
     }
 
-    // 3. GET: /Supplies/Stats
+    [HttpGet]
     public IActionResult Stats()
     {
         return View(_service.GetStats());
     }
 
-    // 4. Action trả về Content (Text)
-    public IActionResult SupplyText()
-    {
-        return Content("Hệ thống quản lý vật tư y tế Mini Medical Supplies Catalog MVC.");
-    }
-
-    // 5. Action trả về JSON
-    public IActionResult SupplyJson()
-    {
-        return Json(_service.GetAll());
-    }
-
-    // 6. Action chuyển hướng
-    public IActionResult GoToList()
-    {
-        return RedirectToAction(nameof(Index));
-    }
-
-    // 7. Action test lỗi 404
-    public IActionResult Force404()
-    {
-        return NotFound("Đây là trang 404 demo.");
-    }
+    [HttpGet]
+    public IActionResult SupplyText() => Content("Hệ thống quản lý vật tư y tế Mini Medical Supplies Catalog MVC.");
 
     [HttpGet]
-    public IActionResult Search(
-        string? keyword,
-        decimal? minPrice,
-        string? sort)
+    public IActionResult SupplyJson() => Json(_service.GetAll());
+
+    [HttpGet]
+    public IActionResult GoToList() => RedirectToAction(nameof(Index));
+
+    [HttpGet]
+    public IActionResult Force404() => NotFound("Đây là trang 404 demo.");
+
+    [HttpGet]
+    public IActionResult Search(string? keyword, decimal? minPrice, string? sort)
     {
-        var supplies = _service
-            .Search(keyword, minPrice, sort)
-            .Select(MapToListItem)
-            .ToList();
+        var supplies = _service.Search(keyword, minPrice, sort)
+                               .Select(MapToListItem)
+                               .ToList();
 
         var vm = new SupplySearchViewModel
         {
-            Keyword = keyword ?? "",
+            Keyword = keyword ?? string.Empty,
             MinPrice = minPrice,
-            Sort = sort ?? "",
+            Sort = sort ?? string.Empty,
             Supplies = supplies
         };
 
@@ -110,31 +94,33 @@ public class SuppliesController : Controller
     }
 
     [HttpGet]
-    public IActionResult Create()
-    {
-        return View(new SupplyCreateViewModel
-        {
-            Quantity = 1,
-            MinStock = 1
-        });
-    }
+    public IActionResult Create() => View(new SupplyCreateViewModel { Quantity = 1, MinStock = 1 });
 
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public IActionResult Create(
-        SupplyCreateViewModel model)
+    public IActionResult Create(SupplyCreateViewModel model)
     {
-        if (!ModelState.IsValid)
-        {
-            return View(model);
-        }
+        if (!ModelState.IsValid) return View(model);
 
         _service.Create(model);
-
-        TempData["SuccessMessage"]
-            = "Đã thêm vật tư thành công.";
-
+        TempData["SuccessMessage"] = "Đã thêm vật tư thành công.";
+        
         return RedirectToAction(nameof(Index));
+    }
+
+    [HttpGet]
+    public async Task<IActionResult> Filter(int? categoryId, decimal? minPrice, decimal? maxPrice)
+    {
+        var supplies = await _service.FilterAsync(categoryId, minPrice, maxPrice);
+        var vm = new SupplyFilterViewModel
+        {
+            CategoryId = categoryId,
+            MinPrice = minPrice,
+            MaxPrice = maxPrice,
+            Supplies = supplies
+        };
+
+        return View(vm);
     }
 
     // --- Private Mappers ---
