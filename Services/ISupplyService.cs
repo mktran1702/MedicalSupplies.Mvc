@@ -5,14 +5,16 @@ namespace MedicalSupplies.Mvc.Services;
 
 public interface ISupplyService
 {
-    // ===== Lab03 =====
+    // ============================
+    // Lab03
+    // ============================
 
     IEnumerable<Supply> GetAll();
 
     Supply? GetById(int id);
 
     SupplyStatsViewModel GetStats();
-    
+
     IEnumerable<Supply> Search(
         string? keyword,
         decimal? minPrice,
@@ -21,7 +23,9 @@ public interface ISupplyService
     Supply Create(
         SupplyCreateViewModel model);
 
-    // ===== Lab04 =====
+    // ============================
+    // Lab04
+    // ============================
 
     Task<List<SupplyListItemViewModel>>
         GetAllAsync();
@@ -34,4 +38,22 @@ public interface ISupplyService
 
     Task<SupplyDetailViewModel?>
         GetByIdAsync(int id);
+
+    // ============================
+    // Lab05
+    // ============================
+
+    Task<SupplyEditViewModel?> GetEditModelAsync(int id);
+
+    Task<bool> UpdateAsync(SupplyEditViewModel model);
+
+    Task<SupplyDeleteViewModel?> GetDeleteModelAsync(int id);
+
+    Task<bool> SoftDeleteAsync(int id, byte[] rowVersion);
+
+    Task<List<SupplyTrashViewModel>> GetTrashAsync();
+
+    Task<bool> RestoreAsync(int id);
+
+    Task<bool> AdjustQuantityAsync(SupplyAdjustQuantityViewModel model);
 }

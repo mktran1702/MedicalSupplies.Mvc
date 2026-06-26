@@ -1,0 +1,63 @@
+@model MedicalSupplies.Mvc.ViewModels.SupplyEditViewModel
+
+@{
+    ViewData["Title"] = "Edit Supply";
+}
+
+<div class="container mt-4">
+    <h2 class="text-primary">Edit Supply</h2>
+
+    <form asp-action="Edit" method="post">
+        <input type="hidden" asp-for="Id" />
+        <input type="hidden" asp-for="RowVersion" />
+
+        <div class="mb-3">
+            <label class="form-label">SKU</label>
+            <input asp-for="Sku" class="form-control" />
+            <span asp-validation-for="Sku" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input asp-for="Name" class="form-control" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Category</label>
+            <input asp-for="Category" class="form-control" />
+            <span asp-validation-for="Category" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Supplier</label>
+            <input asp-for="Supplier" class="form-control" />
+            <span asp-validation-for="Supplier" class="text-danger"></span>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                <label class="form-label">Unit Price</label>
+                <input asp-for="UnitPrice" class="form-control" />
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label">Quantity</label>
+                <input asp-for="Quantity" class="form-control" />
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label">Min Stock</label>
+                <input asp-for="MinStock" class="form-control" />
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary mt-3">
+            Save Changes
+        </button>
+
+        <a asp-action="Index" class="btn btn-secondary mt-3">
+            Back
+        </a>
+    </form>
+</div>

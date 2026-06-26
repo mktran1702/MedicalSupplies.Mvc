@@ -26,6 +26,7 @@ C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Microso
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore.dll
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Microsoft.Identity.Client.dll
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
@@ -38,6 +39,15 @@ C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Microso
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Mono.TextTemplating.dll
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Serilog.dll
+C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Serilog.AspNetCore.dll
+C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\Serilog.Sinks.File.dll
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\System.ClientModel.dll
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\System.CodeDom.dll
 C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\bin\Debug\net10.0\System.Composition.AttributedModel.dll

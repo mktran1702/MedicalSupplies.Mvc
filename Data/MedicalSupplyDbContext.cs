@@ -23,6 +23,17 @@ public class MedicalSupplyDbContext : DbContext
     {
         base.OnModelCreating(modelBuilder);
 
+        modelBuilder.Entity<Supply>()
+            .HasIndex(x => x.SupplyCode)
+            .IsUnique();
+
+        modelBuilder.Entity<Supply>()
+            .Property(x => x.RowVersion)
+            .IsRowVersion();
+
+        modelBuilder.Entity<Supply>()
+            .HasQueryFilter(x => !x.IsDeleted);
+
         // =========================
         // Decimal Precision
         // =========================
@@ -80,7 +91,11 @@ public class MedicalSupplyDbContext : DbContext
                 Quantity = 0,
                 MinStock = 20,
                 LastUpdatedAt = new DateTime(2026, 1, 1),
-                SupplyCategoryId = 1
+                SupplyCategoryId = 1,
+
+                CreatedAt = new DateTime(2026, 1, 1),
+                IsDeleted = false,
+                DeletedAt = null
             },
 
             new Supply
@@ -93,7 +108,11 @@ public class MedicalSupplyDbContext : DbContext
                 Quantity = 150,
                 MinStock = 50,
                 LastUpdatedAt = new DateTime(2026, 1, 1),
-                SupplyCategoryId = 1
+                SupplyCategoryId = 1,
+
+                CreatedAt = new DateTime(2026, 1, 1),
+                IsDeleted = false,
+                DeletedAt = null
             },
 
             new Supply
@@ -106,7 +125,11 @@ public class MedicalSupplyDbContext : DbContext
                 Quantity = 10,
                 MinStock = 20,
                 LastUpdatedAt = new DateTime(2026, 1, 1),
-                SupplyCategoryId = 1
+                SupplyCategoryId = 1,
+
+                CreatedAt = new DateTime(2026, 1, 1),
+                IsDeleted = false,
+                DeletedAt = null
             },
 
             new Supply
@@ -119,7 +142,11 @@ public class MedicalSupplyDbContext : DbContext
                 Quantity = 500,
                 MinStock = 100,
                 LastUpdatedAt = new DateTime(2026, 1, 1),
-                SupplyCategoryId = 2
+                SupplyCategoryId = 2,
+
+                CreatedAt = new DateTime(2026, 1, 1),
+                IsDeleted = false,
+                DeletedAt = null
             },
 
             new Supply
@@ -132,7 +159,11 @@ public class MedicalSupplyDbContext : DbContext
                 Quantity = 35,
                 MinStock = 10,
                 LastUpdatedAt = new DateTime(2026, 1, 1),
-                SupplyCategoryId = 2
+                SupplyCategoryId = 2,
+
+                CreatedAt = new DateTime(2026, 1, 1),
+                IsDeleted = false,
+                DeletedAt = null
             },
 
             new Supply
@@ -145,7 +176,11 @@ public class MedicalSupplyDbContext : DbContext
                 Quantity = 20,
                 MinStock = 5,
                 LastUpdatedAt = new DateTime(2026, 1, 1),
-                SupplyCategoryId = 2
+                SupplyCategoryId = 2,
+
+                CreatedAt = new DateTime(2026, 1, 1),
+                IsDeleted = false,
+                DeletedAt = null
             },
 
             new Supply
@@ -158,7 +193,11 @@ public class MedicalSupplyDbContext : DbContext
                 Quantity = 80,
                 MinStock = 20,
                 LastUpdatedAt = new DateTime(2026, 1, 1),
-                SupplyCategoryId = 3
+                SupplyCategoryId = 3,
+
+                CreatedAt = new DateTime(2026, 1, 1),
+                IsDeleted = false,
+                DeletedAt = null
             },
 
             new Supply
@@ -171,7 +210,11 @@ public class MedicalSupplyDbContext : DbContext
                 Quantity = 60,
                 MinStock = 20,
                 LastUpdatedAt = new DateTime(2026, 1, 1),
-                SupplyCategoryId = 3
+                SupplyCategoryId = 3,
+
+                CreatedAt = new DateTime(2026, 1, 1),
+                IsDeleted = false,
+                DeletedAt = null
             },
 
             new Supply
@@ -184,7 +227,11 @@ public class MedicalSupplyDbContext : DbContext
                 Quantity = 50,
                 MinStock = 15,
                 LastUpdatedAt = new DateTime(2026, 1, 1),
-                SupplyCategoryId = 3
+                SupplyCategoryId = 3,
+
+                CreatedAt = new DateTime(2026, 1, 1),
+                IsDeleted = false,
+                DeletedAt = null
             },
 
             new Supply
@@ -197,7 +244,11 @@ public class MedicalSupplyDbContext : DbContext
                 Quantity = 30,
                 MinStock = 10,
                 LastUpdatedAt = new DateTime(2026, 1, 1),
-                SupplyCategoryId = 3
+                SupplyCategoryId = 3,
+
+                CreatedAt = new DateTime(2026, 1, 1),
+                IsDeleted = false,
+                DeletedAt = null
             }
         );
     }

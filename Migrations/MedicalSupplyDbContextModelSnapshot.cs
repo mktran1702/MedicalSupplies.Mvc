@@ -78,6 +78,15 @@ namespace MedicalSupplies.Mvc.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime?>("DeletedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
                     b.Property<DateTime>("LastUpdatedAt")
                         .HasColumnType("datetime2");
 
@@ -86,11 +95,17 @@ namespace MedicalSupplies.Mvc.Migrations
 
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasMaxLength(200)
-                        .HasColumnType("nvarchar(200)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<int>("Quantity")
                         .HasColumnType("int");
+
+                    b.Property<byte[]>("RowVersion")
+                        .IsConcurrencyToken()
+                        .IsRequired()
+                        .ValueGeneratedOnAddOrUpdate()
+                        .HasColumnType("rowversion");
 
                     b.Property<string>("Supplier")
                         .IsRequired()
@@ -112,16 +127,22 @@ namespace MedicalSupplies.Mvc.Migrations
 
                     b.HasIndex("SupplyCategoryId");
 
+                    b.HasIndex("SupplyCode")
+                        .IsUnique();
+
                     b.ToTable("Supplies");
 
                     b.HasData(
                         new
                         {
                             Id = 1,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDeleted = false,
                             LastUpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MinStock = 20,
                             Name = "N95 Mask",
                             Quantity = 0,
+                            RowVersion = new byte[0],
                             Supplier = "3M",
                             SupplyCategoryId = 1,
                             SupplyCode = "MS001",
@@ -130,10 +151,13 @@ namespace MedicalSupplies.Mvc.Migrations
                         new
                         {
                             Id = 2,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDeleted = false,
                             LastUpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MinStock = 50,
                             Name = "Latex Gloves",
                             Quantity = 150,
+                            RowVersion = new byte[0],
                             Supplier = "Tanaphar",
                             SupplyCategoryId = 1,
                             SupplyCode = "MS002",
@@ -142,10 +166,13 @@ namespace MedicalSupplies.Mvc.Migrations
                         new
                         {
                             Id = 3,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDeleted = false,
                             LastUpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MinStock = 20,
                             Name = "Face Shield",
                             Quantity = 10,
+                            RowVersion = new byte[0],
                             Supplier = "3M",
                             SupplyCategoryId = 1,
                             SupplyCode = "MS003",
@@ -154,10 +181,13 @@ namespace MedicalSupplies.Mvc.Migrations
                         new
                         {
                             Id = 4,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDeleted = false,
                             LastUpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MinStock = 100,
                             Name = "Syringe 5ml",
                             Quantity = 500,
+                            RowVersion = new byte[0],
                             Supplier = "Vinahoc",
                             SupplyCategoryId = 2,
                             SupplyCode = "MS004",
@@ -166,10 +196,13 @@ namespace MedicalSupplies.Mvc.Migrations
                         new
                         {
                             Id = 5,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDeleted = false,
                             LastUpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MinStock = 10,
                             Name = "Thermometer",
                             Quantity = 35,
+                            RowVersion = new byte[0],
                             Supplier = "Omron",
                             SupplyCategoryId = 2,
                             SupplyCode = "MS005",
@@ -178,10 +211,13 @@ namespace MedicalSupplies.Mvc.Migrations
                         new
                         {
                             Id = 6,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDeleted = false,
                             LastUpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MinStock = 5,
                             Name = "Stethoscope",
                             Quantity = 20,
+                            RowVersion = new byte[0],
                             Supplier = "3M",
                             SupplyCategoryId = 2,
                             SupplyCode = "MS006",
@@ -190,10 +226,13 @@ namespace MedicalSupplies.Mvc.Migrations
                         new
                         {
                             Id = 7,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDeleted = false,
                             LastUpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MinStock = 20,
                             Name = "Alcohol 70%",
                             Quantity = 80,
+                            RowVersion = new byte[0],
                             Supplier = "Pharmacity",
                             SupplyCategoryId = 3,
                             SupplyCode = "MS007",
@@ -202,10 +241,13 @@ namespace MedicalSupplies.Mvc.Migrations
                         new
                         {
                             Id = 8,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDeleted = false,
                             LastUpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MinStock = 20,
                             Name = "Hydrogen Peroxide",
                             Quantity = 60,
+                            RowVersion = new byte[0],
                             Supplier = "DHG Pharma",
                             SupplyCategoryId = 3,
                             SupplyCode = "MS008",
@@ -214,10 +256,13 @@ namespace MedicalSupplies.Mvc.Migrations
                         new
                         {
                             Id = 9,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDeleted = false,
                             LastUpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MinStock = 15,
                             Name = "Betadine",
                             Quantity = 50,
+                            RowVersion = new byte[0],
                             Supplier = "Mundipharma",
                             SupplyCategoryId = 3,
                             SupplyCode = "MS009",
@@ -226,10 +271,13 @@ namespace MedicalSupplies.Mvc.Migrations
                         new
                         {
                             Id = 10,
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDeleted = false,
                             LastUpdatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MinStock = 10,
                             Name = "Disinfectant Spray",
                             Quantity = 30,
+                            RowVersion = new byte[0],
                             Supplier = "Lix",
                             SupplyCategoryId = 3,
                             SupplyCode = "MS010",
@@ -280,7 +328,7 @@ namespace MedicalSupplies.Mvc.Migrations
                         .IsRequired();
 
                     b.HasOne("MedicalSupplies.Mvc.Models.Supply", "Supply")
-                        .WithMany("IssueItems")
+                        .WithMany()
                         .HasForeignKey("SupplyId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
@@ -304,11 +352,6 @@ namespace MedicalSupplies.Mvc.Migrations
             modelBuilder.Entity("MedicalSupplies.Mvc.Models.Issue", b =>
                 {
                     b.Navigation("Items");
-                });
-
-            modelBuilder.Entity("MedicalSupplies.Mvc.Models.Supply", b =>
-                {
-                    b.Navigation("IssueItems");
                 });
 
             modelBuilder.Entity("MedicalSupplies.Mvc.Models.SupplyCategory", b =>

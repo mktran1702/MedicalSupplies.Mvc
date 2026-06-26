@@ -18,4 +18,10 @@ public interface ISupplyRepository
     Task AddAsync(Supply supply);
 
     Task SaveChangesAsync();
+
+    Task UpdateAsync(Supply supply);
+
+    Task DeleteAsync(Supply supply);
+
+    Task<List<Supply>> GetDeletedAsync();
 }

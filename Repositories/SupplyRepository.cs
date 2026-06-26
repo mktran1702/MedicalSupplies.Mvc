@@ -81,5 +81,26 @@ public class SupplyRepository : ISupplyRepository
     {
         await _context.SaveChangesAsync();
     }
+
+    public Task UpdateAsync(Supply supply)
+    {
+        _context.Supplies.Update(supply);
+        return Task.CompletedTask;
+    }
+
+    public Task DeleteAsync(Supply supply)
+    {
+        _context.Supplies.Update(supply);
+        return Task.CompletedTask;
+    }
+
+    public async Task<List<Supply>> GetDeletedAsync()
+    {
+        return await _context.Supplies
+            .IgnoreQueryFilters()
+            .Include(x => x.SupplyCategory)
+            .Where(x => x.IsDeleted)
+            .ToListAsync();
+    }
 }
 

@@ -1,0 +1,247 @@
+2026-06-26 23:23:46.826 +07:00 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-26 23:23:46.936 +07:00 [INF] Now listening on: http://localhost:5188
+2026-06-26 23:23:46.938 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-26 23:23:46.940 +07:00 [INF] Hosting environment: Development
+2026-06-26 23:23:46.940 +07:00 [INF] Content root path: C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc
+2026-06-26 23:24:04.018 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Edit/11 - null null
+2026-06-26 23:24:04.047 +07:00 [WRN] Failed to determine the https port for redirect.
+2026-06-26 23:24:04.117 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Edit (MedicalSupplies.Mvc)'
+2026-06-26 23:24:04.202 +07:00 [INF] Route matched with {action = "Edit", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Edit(Int32) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-06-26 23:24:05.321 +07:00 [WRN] Entity 'Supply' has a global query filter defined and is the required end of a relationship with the entity 'IssueItem'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-06-26 23:24:10.865 +07:00 [INF] Executed DbCommand (127ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit) AND [s].[Id] = @id
+2026-06-26 23:24:11.001 +07:00 [INF] Executing ViewResult, running view Edit.
+2026-06-26 23:24:11.326 +07:00 [INF] Executed ViewResult - view Edit executed in 328.2188ms.
+2026-06-26 23:24:11.335 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Edit (MedicalSupplies.Mvc) in 7127.8628ms
+2026-06-26 23:24:11.338 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Edit (MedicalSupplies.Mvc)'
+2026-06-26 23:24:11.350 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Edit/11 - 200 null text/html; charset=utf-8 7338.4886ms
+2026-06-26 23:25:13.435 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5188/Supplies/Edit/11 - application/x-www-form-urlencoded 369
+2026-06-26 23:25:13.460 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Edit (MedicalSupplies.Mvc)'
+2026-06-26 23:25:13.476 +07:00 [INF] Route matched with {action = "Edit", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Edit(MedicalSupplies.Mvc.ViewModels.SupplyEditViewModel) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-06-26 23:25:13.653 +07:00 [INF] Executed DbCommand (13ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit) AND [s].[Id] = @id
+2026-06-26 23:25:13.851 +07:00 [INF] Executed DbCommand (19ms) [Parameters=[@p11='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (DbType = DateTime2), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Int32), @p5='?' (Size = 100), @p6='?' (DbType = Int32), @p12='?' (Size = 8) (DbType = Binary), @p7='?' (Size = 100), @p8='?' (DbType = Int32), @p9='?' (Size = 30), @p10='?' (Precision = 18) (Scale = 2) (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Supplies] SET [CreatedAt] = @p0, [DeletedAt] = @p1, [IsDeleted] = @p2, [LastUpdatedAt] = @p3, [MinStock] = @p4, [Name] = @p5, [Quantity] = @p6, [Supplier] = @p7, [SupplyCategoryId] = @p8, [SupplyCode] = @p9, [UnitPrice] = @p10
+OUTPUT INSERTED.[RowVersion]
+WHERE [Id] = @p11 AND [RowVersion] = @p12;
+2026-06-26 23:25:13.885 +07:00 [INF] Executing RedirectResult, redirecting to /Supplies.
+2026-06-26 23:25:13.892 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Edit (MedicalSupplies.Mvc) in 413.2174ms
+2026-06-26 23:25:13.894 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Edit (MedicalSupplies.Mvc)'
+2026-06-26 23:25:13.896 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5188/Supplies/Edit/11 - 302 0 null 461.8463ms
+2026-06-26 23:25:13.901 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies - null null
+2026-06-26 23:25:13.905 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:25:13.917 +07:00 [INF] Route matched with {action = "Index", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-06-26 23:25:13.990 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-06-26 23:25:14.001 +07:00 [INF] Executing ViewResult, running view Index.
+2026-06-26 23:25:14.032 +07:00 [INF] Executed ViewResult - view Index executed in 32.3492ms.
+2026-06-26 23:25:14.034 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc) in 113.6023ms
+2026-06-26 23:25:14.035 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:25:14.036 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies - 200 null text/html; charset=utf-8 135.4883ms
+2026-06-26 23:29:57.302 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies - null null
+2026-06-26 23:29:57.312 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:29:57.313 +07:00 [INF] Route matched with {action = "Index", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-06-26 23:29:57.331 +07:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-06-26 23:29:57.336 +07:00 [INF] Executing ViewResult, running view Index.
+2026-06-26 23:29:57.339 +07:00 [INF] Executed ViewResult - view Index executed in 3.0112ms.
+2026-06-26 23:29:57.340 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc) in 25.9768ms
+2026-06-26 23:29:57.341 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:29:57.342 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies - 200 null text/html; charset=utf-8 39.6856ms
+2026-06-26 23:29:59.904 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Stats - null null
+2026-06-26 23:29:59.911 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc)'
+2026-06-26 23:29:59.917 +07:00 [INF] Route matched with {action = "Stats", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Stats() on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-06-26 23:29:59.933 +07:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-06-26 23:29:59.943 +07:00 [INF] Executing ViewResult, running view Stats.
+2026-06-26 23:29:59.951 +07:00 [INF] Executed ViewResult - view Stats executed in 9.8932ms.
+2026-06-26 23:29:59.953 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc) in 32.5208ms
+2026-06-26 23:29:59.954 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc)'
+2026-06-26 23:29:59.955 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Stats - 200 null text/html; charset=utf-8 51.0596ms
+2026-06-26 23:30:24.144 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Search - null null
+2026-06-26 23:30:24.146 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc)'
+2026-06-26 23:30:24.150 +07:00 [INF] Route matched with {action = "Search", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(System.String, System.Nullable`1[System.Decimal], System.String) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-06-26 23:30:24.160 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-06-26 23:30:24.165 +07:00 [INF] Executing ViewResult, running view Search.
+2026-06-26 23:30:24.192 +07:00 [INF] Executed ViewResult - view Search executed in 28.0258ms.
+2026-06-26 23:30:24.194 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc) in 41.4903ms
+2026-06-26 23:30:24.195 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc)'
+2026-06-26 23:30:24.196 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Search - 200 null text/html; charset=utf-8 52.336ms
+2026-06-26 23:30:50.006 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Search?Keyword=gloves&MinPrice=5000&Sort=price_desc - null null
+2026-06-26 23:30:50.013 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc)'
+2026-06-26 23:30:50.014 +07:00 [INF] Route matched with {action = "Search", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(System.String, System.Nullable`1[System.Decimal], System.String) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-06-26 23:30:50.039 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-06-26 23:30:50.042 +07:00 [INF] Executing ViewResult, running view Search.
+2026-06-26 23:30:50.044 +07:00 [INF] Executed ViewResult - view Search executed in 1.7175ms.
+2026-06-26 23:30:50.045 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc) in 29.5629ms
+2026-06-26 23:30:50.046 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc)'
+2026-06-26 23:30:50.047 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Search?Keyword=gloves&MinPrice=5000&Sort=price_desc - 200 null text/html; charset=utf-8 41.1914ms
+2026-06-26 23:31:12.421 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Filter - null null
+2026-06-26 23:31:12.428 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Filter (MedicalSupplies.Mvc)'
+2026-06-26 23:31:12.442 +07:00 [INF] Route matched with {action = "Filter", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Filter(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-06-26 23:31:12.451 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-06-26 23:31:12.454 +07:00 [INF] Executing ViewResult, running view Index.
+2026-06-26 23:31:12.455 +07:00 [INF] Executed ViewResult - view Index executed in 1.3396ms.
+2026-06-26 23:31:12.456 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Filter (MedicalSupplies.Mvc) in 11.2396ms
+2026-06-26 23:31:12.457 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Filter (MedicalSupplies.Mvc)'
+2026-06-26 23:31:12.458 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Filter - 200 null text/html; charset=utf-8 36.7165ms
+2026-06-26 23:31:14.966 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Categories - null null
+2026-06-26 23:31:14.972 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:31:14.983 +07:00 [INF] Route matched with {action = "Index", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MedicalSupplies.Mvc.Controllers.CategoriesController (MedicalSupplies.Mvc).
+2026-06-26 23:31:15.048 +07:00 [INF] Executed DbCommand (24ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Name], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[LastUpdatedAt], [s1].[MinStock], [s1].[Name], [s1].[Quantity], [s1].[RowVersion], [s1].[Supplier], [s1].[SupplyCategoryId], [s1].[SupplyCode], [s1].[UnitPrice]
+FROM [SupplyCategories] AS [s]
+LEFT JOIN (
+    SELECT [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[LastUpdatedAt], [s0].[MinStock], [s0].[Name], [s0].[Quantity], [s0].[RowVersion], [s0].[Supplier], [s0].[SupplyCategoryId], [s0].[SupplyCode], [s0].[UnitPrice]
+    FROM [Supplies] AS [s0]
+    WHERE [s0].[IsDeleted] = CAST(0 AS bit)
+) AS [s1] ON [s].[Id] = [s1].[SupplyCategoryId]
+ORDER BY [s].[Id]
+2026-06-26 23:31:15.054 +07:00 [INF] Executing ViewResult, running view Index.
+2026-06-26 23:31:15.060 +07:00 [INF] Executed ViewResult - view Index executed in 5.6024ms.
+2026-06-26 23:31:15.060 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc) in 74.2115ms
+2026-06-26 23:31:15.061 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:31:15.062 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Categories - 200 null text/html; charset=utf-8 95.9249ms
+2026-06-26 23:31:16.815 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Issues/Create - null null
+2026-06-26 23:31:16.824 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc)'
+2026-06-26 23:31:16.836 +07:00 [INF] Route matched with {action = "Create", controller = "Issues"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller MedicalSupplies.Mvc.Controllers.IssuesController (MedicalSupplies.Mvc).
+2026-06-26 23:31:16.856 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-06-26 23:31:16.895 +07:00 [INF] Executing ViewResult, running view Create.
+2026-06-26 23:31:16.930 +07:00 [INF] Executed ViewResult - view Create executed in 35.6102ms.
+2026-06-26 23:31:16.931 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc) in 92.6886ms
+2026-06-26 23:31:16.932 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc)'
+2026-06-26 23:31:16.934 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Issues/Create - 200 null text/html; charset=utf-8 118.0894ms
+2026-06-26 23:31:19.338 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/DataHealth - null null
+2026-06-26 23:31:19.340 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:31:19.342 +07:00 [INF] Route matched with {action = "Index", controller = "DataHealth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.DataHealthController (MedicalSupplies.Mvc).
+2026-06-26 23:31:19.360 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-06-26 23:31:19.405 +07:00 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Supplies] AS [s]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-06-26 23:31:19.417 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [SupplyCategories] AS [s]
+2026-06-26 23:31:19.425 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Issues] AS [i]
+2026-06-26 23:31:19.428 +07:00 [INF] Executing ViewResult, running view Index.
+2026-06-26 23:31:19.434 +07:00 [INF] Executed ViewResult - view Index executed in 6.7481ms.
+2026-06-26 23:31:19.436 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc) in 92.8112ms
+2026-06-26 23:31:19.437 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:31:19.438 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/DataHealth - 200 null text/html; charset=utf-8 99.6252ms
+2026-06-26 23:31:20.843 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Trash - null null
+2026-06-26 23:31:20.848 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Trash (MedicalSupplies.Mvc)'
+2026-06-26 23:31:20.858 +07:00 [INF] Route matched with {action = "Trash", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Trash() on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-06-26 23:31:20.876 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(1 AS bit)
+2026-06-26 23:31:20.879 +07:00 [INF] Executing ViewResult, running view Trash.
+2026-06-26 23:31:20.888 +07:00 [INF] Executed ViewResult - view Trash executed in 8.7574ms.
+2026-06-26 23:31:20.889 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Trash (MedicalSupplies.Mvc) in 29.1321ms
+2026-06-26 23:31:20.890 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Trash (MedicalSupplies.Mvc)'
+2026-06-26 23:31:20.890 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Trash - 200 null text/html; charset=utf-8 47.7164ms
+2026-06-26 23:31:22.134 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Categories - null null
+2026-06-26 23:31:22.135 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:31:22.136 +07:00 [INF] Route matched with {action = "Index", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MedicalSupplies.Mvc.Controllers.CategoriesController (MedicalSupplies.Mvc).
+2026-06-26 23:31:22.145 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Name], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[LastUpdatedAt], [s1].[MinStock], [s1].[Name], [s1].[Quantity], [s1].[RowVersion], [s1].[Supplier], [s1].[SupplyCategoryId], [s1].[SupplyCode], [s1].[UnitPrice]
+FROM [SupplyCategories] AS [s]
+LEFT JOIN (
+    SELECT [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[LastUpdatedAt], [s0].[MinStock], [s0].[Name], [s0].[Quantity], [s0].[RowVersion], [s0].[Supplier], [s0].[SupplyCategoryId], [s0].[SupplyCode], [s0].[UnitPrice]
+    FROM [Supplies] AS [s0]
+    WHERE [s0].[IsDeleted] = CAST(0 AS bit)
+) AS [s1] ON [s].[Id] = [s1].[SupplyCategoryId]
+ORDER BY [s].[Id]
+2026-06-26 23:31:22.147 +07:00 [INF] Executing ViewResult, running view Index.
+2026-06-26 23:31:22.150 +07:00 [INF] Executed ViewResult - view Index executed in 2.9492ms.
+2026-06-26 23:31:22.152 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc) in 14.3052ms
+2026-06-26 23:31:22.153 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:31:22.154 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Categories - 200 null text/html; charset=utf-8 20.2694ms
+2026-06-26 23:31:38.291 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Categories - null null
+2026-06-26 23:31:38.296 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:31:38.297 +07:00 [INF] Route matched with {action = "Index", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MedicalSupplies.Mvc.Controllers.CategoriesController (MedicalSupplies.Mvc).
+2026-06-26 23:31:38.307 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Name], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[LastUpdatedAt], [s1].[MinStock], [s1].[Name], [s1].[Quantity], [s1].[RowVersion], [s1].[Supplier], [s1].[SupplyCategoryId], [s1].[SupplyCode], [s1].[UnitPrice]
+FROM [SupplyCategories] AS [s]
+LEFT JOIN (
+    SELECT [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[LastUpdatedAt], [s0].[MinStock], [s0].[Name], [s0].[Quantity], [s0].[RowVersion], [s0].[Supplier], [s0].[SupplyCategoryId], [s0].[SupplyCode], [s0].[UnitPrice]
+    FROM [Supplies] AS [s0]
+    WHERE [s0].[IsDeleted] = CAST(0 AS bit)
+) AS [s1] ON [s].[Id] = [s1].[SupplyCategoryId]
+ORDER BY [s].[Id]
+2026-06-26 23:31:38.310 +07:00 [INF] Executing ViewResult, running view Index.
+2026-06-26 23:31:38.311 +07:00 [INF] Executed ViewResult - view Index executed in 1.4947ms.
+2026-06-26 23:31:38.314 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc) in 14.9121ms
+2026-06-26 23:31:38.315 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:31:38.316 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Categories - 200 null text/html; charset=utf-8 24.9936ms
+2026-06-26 23:31:39.119 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Issues/Create - null null
+2026-06-26 23:31:39.124 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc)'
+2026-06-26 23:31:39.127 +07:00 [INF] Route matched with {action = "Create", controller = "Issues"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller MedicalSupplies.Mvc.Controllers.IssuesController (MedicalSupplies.Mvc).
+2026-06-26 23:31:39.138 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-06-26 23:31:39.142 +07:00 [INF] Executing ViewResult, running view Create.
+2026-06-26 23:31:39.148 +07:00 [INF] Executed ViewResult - view Create executed in 6.3421ms.
+2026-06-26 23:31:39.151 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc) in 20.381ms
+2026-06-26 23:31:39.158 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc)'
+2026-06-26 23:31:39.160 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Issues/Create - 200 null text/html; charset=utf-8 40.8078ms
+2026-06-26 23:32:00.957 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/DataHealth - null null
+2026-06-26 23:32:00.959 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:32:00.960 +07:00 [INF] Route matched with {action = "Index", controller = "DataHealth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.DataHealthController (MedicalSupplies.Mvc).
+2026-06-26 23:32:00.966 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-06-26 23:32:00.970 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Supplies] AS [s]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-06-26 23:32:00.973 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [SupplyCategories] AS [s]
+2026-06-26 23:32:00.978 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Issues] AS [i]
+2026-06-26 23:32:00.980 +07:00 [INF] Executing ViewResult, running view Index.
+2026-06-26 23:32:00.981 +07:00 [INF] Executed ViewResult - view Index executed in 1.1674ms.
+2026-06-26 23:32:00.982 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc) in 20.3249ms
+2026-06-26 23:32:00.983 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc)'
+2026-06-26 23:32:00.985 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/DataHealth - 200 null text/html; charset=utf-8 28.0306ms
+2026-06-26 23:37:48.327 +07:00 [INF] Application is shutting down...

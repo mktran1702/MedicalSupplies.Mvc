@@ -29,4 +29,7 @@ public class SupplyCreateViewModel
     [Range(0, 10000,
         ErrorMessage = "Mức tồn tối thiểu phải từ 0 đến 10.000")]
     public int MinStock { get; set; }
+
+    // Lab05
+    public byte[] RowVersion { get; set; } = Array.Empty<byte>();
 }

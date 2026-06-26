@@ -12,15 +12,13 @@ public class Supply
     public string SupplyCode { get; set; } = string.Empty;
 
     [Required]
-    [StringLength(200)]
+    [StringLength(100)]
     public string Name { get; set; } = string.Empty;
 
-    [Required]
     [StringLength(100)]
     public string Supplier { get; set; } = string.Empty;
 
-    [Range(0, 100000000)]
-    [Column(TypeName = "decimal(18,2)")]
+    [Range(0.01, 100000000)]
     public decimal UnitPrice { get; set; }
 
     [Range(0, 100000)]
@@ -32,6 +30,7 @@ public class Supply
     public DateTime LastUpdatedAt { get; set; }
 
     public int SupplyCategoryId { get; set; }
+
     public SupplyCategory? SupplyCategory { get; set; }
 
     [NotMapped]
@@ -44,5 +43,20 @@ public class Supply
     [NotMapped]
     public string Category => SupplyCategory?.Name ?? string.Empty;
 
-    public ICollection<IssueItem> IssueItems { get; set; } = new List<IssueItem>();
+    // ==========================
+    // Lab05
+    // ==========================
+    /// Thời điểm tạo
+    public DateTime CreatedAt { get; set; }
+
+    /// Soft Delete
+    public bool IsDeleted { get; set; }
+
+    /// Thời điểm xóa mềm
+    public DateTime? DeletedAt { get; set; }
+
+    /// Concurrency Token
+    /// SQL Server tự quản lý
+    [Timestamp]
+    public byte[] RowVersion { get; set; } = Array.Empty<byte>();
 }

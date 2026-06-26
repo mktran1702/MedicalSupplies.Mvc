@@ -33,4 +33,8 @@ public class SupplyDetailViewModel
     public string ReorderSuggestion => Quantity <= MinStock 
         ? $"Nên nhập thêm ít nhất {MinStock * 2 - Quantity}" 
         : "Không cần nhập thêm";
+
+    public DateTime CreatedAt { get; set; }
+
+    public byte[] RowVersion { get; set; } = Array.Empty<byte>();
 }
