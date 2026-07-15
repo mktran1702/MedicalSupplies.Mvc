@@ -1,9 +1,11 @@
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using MedicalSupplies.Mvc.Models;
 
 namespace MedicalSupplies.Mvc.Data;
 
-public class MedicalSupplyDbContext : DbContext
+public class MedicalSupplyDbContext
+    : IdentityDbContext<ApplicationUser>
 {
     public MedicalSupplyDbContext(
         DbContextOptions<MedicalSupplyDbContext> options)

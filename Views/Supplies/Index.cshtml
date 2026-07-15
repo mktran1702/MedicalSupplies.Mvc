@@ -6,8 +6,18 @@
 <div class="page-header d-flex justify-content-between align-items-center mb-4">
     <h2 class="page-title">Quản lý kho vật tư y tế</h2>
     <div>
-        <a class="btn btn-secondary" asp-action="Search">Tìm kiếm</a>
-        <a class="btn btn-primary" asp-action="Create">Thêm vật tư</a>
+        <a class="btn btn-secondary"
+        asp-action="Search">
+            Tìm kiếm
+        </a>
+
+        @if (User.IsInRole("Admin") || User.IsInRole("Staff"))
+        {
+            <a class="btn btn-primary"
+            asp-action="Create">
+                Thêm vật tư
+            </a>
+        }
     </div>
 </div>
 
@@ -45,10 +55,46 @@ else
                     <td>@item.UnitPrice.ToString("N0")</td>
                     <td>@item.Quantity</td>
                     <td>
-                        <a asp-action="Detail" asp-route-id="@item.Id" class="btn btn-sm btn-info">Chi tiết</a>
-                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Sửa</a>
-                        <a asp-action="AdjustStock" asp-route-id="@item.Id" class="btn btn-sm btn-secondary">Kho</a>
-                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Xóa</a>
+
+                        <a asp-action="Detail"
+                        asp-route-id="@item.Id"
+                        class="btn btn-sm btn-info">
+                            Chi tiết
+                        </a>
+
+                        @if (User.IsInRole("Admin") || User.IsInRole("Staff"))
+                        {
+                            <a asp-action="Edit"
+                            asp-route-id="@item.Id"
+                            class="btn btn-sm btn-warning">
+                                Sửa
+                            </a>
+
+                            <a asp-action="AdjustStock"
+                            asp-route-id="@item.Id"
+                            class="btn btn-sm btn-secondary">
+                                Kho
+                            </a>
+                        }
+
+                        @if (User.IsInRole("Admin"))
+                        {
+                            <a asp-action="Delete"
+                            asp-route-id="@item.Id"
+                            class="btn btn-sm btn-danger">
+                                Xóa
+                            </a>
+                        }
+
+                        @if(User.IsInRole("Admin"))
+                        {
+                            <a asp-action="ReplaceImage"
+                            asp-route-id="@item.Id"
+                            class="btn btn-info">
+                            Đổi ảnh
+                            </a>
+                        }
+
                     </td>
                 </tr>
             }

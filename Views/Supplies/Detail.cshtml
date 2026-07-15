@@ -1,33 +1,141 @@
 @model SupplyDetailViewModel
+
 @{
     ViewData["Title"] = "Chi tiết vật tư";
 }
 
-<div class="page-header">
+<div class="page-header mb-4">
     <h2 class="page-title">@Model.Name</h2>
 </div>
 
-<div class="row">
-    <div class="col-md-8">
-        <ul class="list-group">
-            <li class="list-group-item"><strong>SKU:</strong> <span>@Model.Sku</span></li>
-            <li class="list-group-item"><strong>Nhóm:</strong> <span>@Model.Category</span></li>
-            <li class="list-group-item"><strong>Nhà cung cấp:</strong> <span>@Model.Supplier</span></li>
-            <li class="list-group-item"><strong>Đơn giá:</strong> <span>@Model.PriceText</span></li>
-            <li class="list-group-item"><strong>Tổng giá trị tồn:</strong> <span>@Model.InventoryValueText</span></li>
-            <li class="list-group-item"><strong>Cập nhật lúc:</strong> <span>@Model.LastUpdatedText</span></li>
-        </ul>
-    </div>
-    <div class="col-md-4">
-        <div class="card">
-            <h5 class="card-title">Kiểm soát kho</h5>
-            <p style="margin-bottom: 10px;">Trạng thái: <span class="@Model.StockStatusClass">@Model.StockStatus</span></p>
-            <p style="margin-bottom: 15px;">Số lượng: <strong>@Model.Quantity</strong> / Tối thiểu: @Model.MinStock</p>
-            <div class="alert alert-info">
-                @Model.ReorderSuggestion
+<div class="row g-4">
+
+    <!-- Thông tin -->
+    <div class="col-lg-8">
+
+        <div class="card shadow-sm">
+            <div class="card-header">
+                <h5 class="mb-0">Thông tin vật tư</h5>
+            </div>
+
+            <div class="card-body">
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item d-flex justify-content-between">
+                        <strong>SKU</strong>
+                        <span>@Model.Sku</span>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between">
+                        <strong>Nhóm</strong>
+                        <span>@Model.Category</span>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between">
+                        <strong>Nhà cung cấp</strong>
+                        <span>@Model.Supplier</span>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between">
+                        <strong>Đơn giá</strong>
+                        <span>@Model.PriceText</span>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between">
+                        <strong>Tổng giá trị tồn</strong>
+                        <span>@Model.InventoryValueText</span>
+                    </li>
+
+                    <li class="list-group-item d-flex justify-content-between">
+                        <strong>Cập nhật lúc</strong>
+                        <span>@Model.LastUpdatedText</span>
+                    </li>
+
+                </ul>
+
             </div>
         </div>
+
     </div>
+
+    <!-- Kho + Ảnh -->
+    <div class="col-lg-4">
+
+        <div class="card shadow-sm mb-4">
+
+            <div class="card-header">
+                <h5 class="mb-0">Kiểm soát kho</h5>
+            </div>
+
+            <div class="card-body">
+
+                <p>
+                    <strong>Trạng thái:</strong>
+                    <span class="@Model.StockStatusClass">
+                        @Model.StockStatus
+                    </span>
+                </p>
+
+                <p>
+                    <strong>Số lượng:</strong>
+                    @Model.Quantity
+                    /
+                    @Model.MinStock
+                </p>
+
+                <div class="alert alert-info mb-0">
+                    @Model.ReorderSuggestion
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="card shadow-sm">
+
+            <div class="card-header">
+                <h5 class="mb-0">Ảnh vật tư</h5>
+            </div>
+
+            <div class="card-body text-center">
+
+                @if (!string.IsNullOrWhiteSpace(Model.ImagePath))
+                {
+                    <img src="@Model.ImagePath"
+                         alt="@Model.Name"
+                         class="img-fluid rounded border shadow-sm"
+                         style="max-height:280px;" />
+                }
+                else
+                {
+                    <div class="alert alert-warning mb-0">
+                        Chưa có ảnh vật tư.
+                    </div>
+                }
+
+            </div>
+
+        </div>
+
+    </div>
+
 </div>
 
-<a asp-controller="Supplies" asp-action="Index" class="btn btn-secondary mt-3">Quay lại danh sách</a>
+<div class="mt-4">
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+        ← Quay lại danh sách
+    </a>
+
+    @if (User.IsInRole("Admin"))
+    {
+        <a asp-action="ReplaceImage"
+           asp-route-id="@Model.Id"
+           class="btn btn-warning">
+            📷 Đổi ảnh
+        </a>
+    }
+
+</div>

@@ -1,0 +1,239 @@
+2026-07-11 23:48:21.166 +07:00 [INF] Executed DbCommand (63ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-11 23:48:21.267 +07:00 [INF] Executed DbCommand (41ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+IF SERVERPROPERTY('EngineEdition') <> 5
+BEGIN
+    ALTER DATABASE [MedicalSuppliesLab04] SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
+END;
+2026-07-11 23:48:21.405 +07:00 [INF] Executed DbCommand (134ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+DROP DATABASE [MedicalSuppliesLab04];
+2026-07-11 23:48:48.957 +07:00 [WRN] Entity 'Supply' has a global query filter defined and is the required end of a relationship with the entity 'IssueItem'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-11 23:49:26.152 +07:00 [WRN] Entity 'Supply' has a global query filter defined and is the required end of a relationship with the entity 'IssueItem'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-11 23:49:26.971 +07:00 [INF] Executed DbCommand (270ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+CREATE DATABASE [MedicalSuppliesLab04];
+2026-07-11 23:49:27.045 +07:00 [INF] Executed DbCommand (64ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+IF SERVERPROPERTY('EngineEdition') <> 5
+BEGIN
+    ALTER DATABASE [MedicalSuppliesLab04] SET READ_COMMITTED_SNAPSHOT ON;
+END;
+2026-07-11 23:49:27.126 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-11 23:49:27.133 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-07-11 23:49:27.174 +07:00 [INF] Executed DbCommand (38ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2026-07-11 23:49:27.249 +07:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2026-07-11 23:49:27.262 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-11 23:49:27.266 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-07-11 23:49:27.279 +07:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-07-11 23:49:27.291 +07:00 [INF] Applying migration '20260711164849_InitialCreateLab06'.
+2026-07-11 23:49:27.369 +07:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [AspNetRoles] (
+    [Id] nvarchar(450) NOT NULL,
+    [Name] nvarchar(256) NULL,
+    [NormalizedName] nvarchar(256) NULL,
+    [ConcurrencyStamp] nvarchar(max) NULL,
+    CONSTRAINT [PK_AspNetRoles] PRIMARY KEY ([Id])
+);
+2026-07-11 23:49:27.374 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [AspNetUsers] (
+    [Id] nvarchar(450) NOT NULL,
+    [FullName] nvarchar(max) NULL,
+    [UserName] nvarchar(256) NULL,
+    [NormalizedUserName] nvarchar(256) NULL,
+    [Email] nvarchar(256) NULL,
+    [NormalizedEmail] nvarchar(256) NULL,
+    [EmailConfirmed] bit NOT NULL,
+    [PasswordHash] nvarchar(max) NULL,
+    [SecurityStamp] nvarchar(max) NULL,
+    [ConcurrencyStamp] nvarchar(max) NULL,
+    [PhoneNumber] nvarchar(max) NULL,
+    [PhoneNumberConfirmed] bit NOT NULL,
+    [TwoFactorEnabled] bit NOT NULL,
+    [LockoutEnd] datetimeoffset NULL,
+    [LockoutEnabled] bit NOT NULL,
+    [AccessFailedCount] int NOT NULL,
+    CONSTRAINT [PK_AspNetUsers] PRIMARY KEY ([Id])
+);
+2026-07-11 23:49:27.378 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Issues] (
+    [Id] int NOT NULL IDENTITY,
+    [CreatedAt] datetime2 NOT NULL,
+    [TotalAmount] decimal(18,2) NOT NULL,
+    CONSTRAINT [PK_Issues] PRIMARY KEY ([Id])
+);
+2026-07-11 23:49:27.381 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [SupplyCategories] (
+    [Id] int NOT NULL IDENTITY,
+    [Name] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_SupplyCategories] PRIMARY KEY ([Id])
+);
+2026-07-11 23:49:27.385 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [AspNetRoleClaims] (
+    [Id] int NOT NULL IDENTITY,
+    [RoleId] nvarchar(450) NOT NULL,
+    [ClaimType] nvarchar(max) NULL,
+    [ClaimValue] nvarchar(max) NULL,
+    CONSTRAINT [PK_AspNetRoleClaims] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_AspNetRoleClaims_AspNetRoles_RoleId] FOREIGN KEY ([RoleId]) REFERENCES [AspNetRoles] ([Id]) ON DELETE CASCADE
+);
+2026-07-11 23:49:27.389 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [AspNetUserClaims] (
+    [Id] int NOT NULL IDENTITY,
+    [UserId] nvarchar(450) NOT NULL,
+    [ClaimType] nvarchar(max) NULL,
+    [ClaimValue] nvarchar(max) NULL,
+    CONSTRAINT [PK_AspNetUserClaims] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_AspNetUserClaims_AspNetUsers_UserId] FOREIGN KEY ([UserId]) REFERENCES [AspNetUsers] ([Id]) ON DELETE CASCADE
+);
+2026-07-11 23:49:27.395 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [AspNetUserLogins] (
+    [LoginProvider] nvarchar(450) NOT NULL,
+    [ProviderKey] nvarchar(450) NOT NULL,
+    [ProviderDisplayName] nvarchar(max) NULL,
+    [UserId] nvarchar(450) NOT NULL,
+    CONSTRAINT [PK_AspNetUserLogins] PRIMARY KEY ([LoginProvider], [ProviderKey]),
+    CONSTRAINT [FK_AspNetUserLogins_AspNetUsers_UserId] FOREIGN KEY ([UserId]) REFERENCES [AspNetUsers] ([Id]) ON DELETE CASCADE
+);
+2026-07-11 23:49:27.399 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [AspNetUserRoles] (
+    [UserId] nvarchar(450) NOT NULL,
+    [RoleId] nvarchar(450) NOT NULL,
+    CONSTRAINT [PK_AspNetUserRoles] PRIMARY KEY ([UserId], [RoleId]),
+    CONSTRAINT [FK_AspNetUserRoles_AspNetRoles_RoleId] FOREIGN KEY ([RoleId]) REFERENCES [AspNetRoles] ([Id]) ON DELETE CASCADE,
+    CONSTRAINT [FK_AspNetUserRoles_AspNetUsers_UserId] FOREIGN KEY ([UserId]) REFERENCES [AspNetUsers] ([Id]) ON DELETE CASCADE
+);
+2026-07-11 23:49:27.403 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [AspNetUserTokens] (
+    [UserId] nvarchar(450) NOT NULL,
+    [LoginProvider] nvarchar(450) NOT NULL,
+    [Name] nvarchar(450) NOT NULL,
+    [Value] nvarchar(max) NULL,
+    CONSTRAINT [PK_AspNetUserTokens] PRIMARY KEY ([UserId], [LoginProvider], [Name]),
+    CONSTRAINT [FK_AspNetUserTokens_AspNetUsers_UserId] FOREIGN KEY ([UserId]) REFERENCES [AspNetUsers] ([Id]) ON DELETE CASCADE
+);
+2026-07-11 23:49:27.408 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Supplies] (
+    [Id] int NOT NULL IDENTITY,
+    [SupplyCode] nvarchar(30) NOT NULL,
+    [Name] nvarchar(100) NOT NULL,
+    [Supplier] nvarchar(100) NOT NULL,
+    [UnitPrice] decimal(18,2) NOT NULL,
+    [Quantity] int NOT NULL,
+    [MinStock] int NOT NULL,
+    [LastUpdatedAt] datetime2 NOT NULL,
+    [SupplyCategoryId] int NOT NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    [IsDeleted] bit NOT NULL,
+    [DeletedAt] datetime2 NULL,
+    [RowVersion] rowversion NOT NULL,
+    CONSTRAINT [PK_Supplies] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_Supplies_SupplyCategories_SupplyCategoryId] FOREIGN KEY ([SupplyCategoryId]) REFERENCES [SupplyCategories] ([Id]) ON DELETE CASCADE
+);
+2026-07-11 23:49:27.413 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [IssueItems] (
+    [Id] int NOT NULL IDENTITY,
+    [IssueId] int NOT NULL,
+    [SupplyId] int NOT NULL,
+    [Quantity] int NOT NULL,
+    [UnitPrice] decimal(18,2) NOT NULL,
+    CONSTRAINT [PK_IssueItems] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_IssueItems_Issues_IssueId] FOREIGN KEY ([IssueId]) REFERENCES [Issues] ([Id]) ON DELETE CASCADE,
+    CONSTRAINT [FK_IssueItems_Supplies_SupplyId] FOREIGN KEY ([SupplyId]) REFERENCES [Supplies] ([Id]) ON DELETE CASCADE
+);
+2026-07-11 23:49:27.484 +07:00 [INF] Executed DbCommand (68ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF EXISTS (SELECT * FROM [sys].[identity_columns] WHERE [name] IN (N'Id', N'Name') AND [object_id] = OBJECT_ID(N'[SupplyCategories]'))
+    SET IDENTITY_INSERT [SupplyCategories] ON;
+INSERT INTO [SupplyCategories] ([Id], [Name])
+VALUES (1, N'Protective Equipment'),
+(2, N'Medical Tools'),
+(3, N'Chemicals');
+IF EXISTS (SELECT * FROM [sys].[identity_columns] WHERE [name] IN (N'Id', N'Name') AND [object_id] = OBJECT_ID(N'[SupplyCategories]'))
+    SET IDENTITY_INSERT [SupplyCategories] OFF;
+2026-07-11 23:49:27.516 +07:00 [INF] Executed DbCommand (30ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF EXISTS (SELECT * FROM [sys].[identity_columns] WHERE [name] IN (N'Id', N'CreatedAt', N'DeletedAt', N'IsDeleted', N'LastUpdatedAt', N'MinStock', N'Name', N'Quantity', N'Supplier', N'SupplyCategoryId', N'SupplyCode', N'UnitPrice') AND [object_id] = OBJECT_ID(N'[Supplies]'))
+    SET IDENTITY_INSERT [Supplies] ON;
+INSERT INTO [Supplies] ([Id], [CreatedAt], [DeletedAt], [IsDeleted], [LastUpdatedAt], [MinStock], [Name], [Quantity], [Supplier], [SupplyCategoryId], [SupplyCode], [UnitPrice])
+VALUES (1, '2026-01-01T00:00:00.0000000', NULL, CAST(0 AS bit), '2026-01-01T00:00:00.0000000', 20, N'N95 Mask', 0, N'3M', 1, N'MS001', 25000.0),
+(2, '2026-01-01T00:00:00.0000000', NULL, CAST(0 AS bit), '2026-01-01T00:00:00.0000000', 50, N'Latex Gloves', 150, N'Tanaphar', 1, N'MS002', 50000.0),
+(3, '2026-01-01T00:00:00.0000000', NULL, CAST(0 AS bit), '2026-01-01T00:00:00.0000000', 20, N'Face Shield', 10, N'3M', 1, N'MS003', 75000.0),
+(4, '2026-01-01T00:00:00.0000000', NULL, CAST(0 AS bit), '2026-01-01T00:00:00.0000000', 100, N'Syringe 5ml', 500, N'Vinahoc', 2, N'MS004', 1500.0),
+(5, '2026-01-01T00:00:00.0000000', NULL, CAST(0 AS bit), '2026-01-01T00:00:00.0000000', 10, N'Thermometer', 35, N'Omron', 2, N'MS005', 120000.0),
+(6, '2026-01-01T00:00:00.0000000', NULL, CAST(0 AS bit), '2026-01-01T00:00:00.0000000', 5, N'Stethoscope', 20, N'3M', 2, N'MS006', 350000.0),
+(7, '2026-01-01T00:00:00.0000000', NULL, CAST(0 AS bit), '2026-01-01T00:00:00.0000000', 20, N'Alcohol 70%', 80, N'Pharmacity', 3, N'MS007', 15000.0),
+(8, '2026-01-01T00:00:00.0000000', NULL, CAST(0 AS bit), '2026-01-01T00:00:00.0000000', 20, N'Hydrogen Peroxide', 60, N'DHG Pharma', 3, N'MS008', 22000.0),
+(9, '2026-01-01T00:00:00.0000000', NULL, CAST(0 AS bit), '2026-01-01T00:00:00.0000000', 15, N'Betadine', 50, N'Mundipharma', 3, N'MS009', 45000.0),
+(10, '2026-01-01T00:00:00.0000000', NULL, CAST(0 AS bit), '2026-01-01T00:00:00.0000000', 10, N'Disinfectant Spray', 30, N'Lix', 3, N'MS010', 55000.0);
+IF EXISTS (SELECT * FROM [sys].[identity_columns] WHERE [name] IN (N'Id', N'CreatedAt', N'DeletedAt', N'IsDeleted', N'LastUpdatedAt', N'MinStock', N'Name', N'Quantity', N'Supplier', N'SupplyCategoryId', N'SupplyCode', N'UnitPrice') AND [object_id] = OBJECT_ID(N'[Supplies]'))
+    SET IDENTITY_INSERT [Supplies] OFF;
+2026-07-11 23:49:27.519 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_AspNetRoleClaims_RoleId] ON [AspNetRoleClaims] ([RoleId]);
+2026-07-11 23:49:27.522 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX [RoleNameIndex] ON [AspNetRoles] ([NormalizedName]) WHERE [NormalizedName] IS NOT NULL;
+2026-07-11 23:49:27.524 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_AspNetUserClaims_UserId] ON [AspNetUserClaims] ([UserId]);
+2026-07-11 23:49:27.527 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_AspNetUserLogins_UserId] ON [AspNetUserLogins] ([UserId]);
+2026-07-11 23:49:27.530 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_AspNetUserRoles_RoleId] ON [AspNetUserRoles] ([RoleId]);
+2026-07-11 23:49:27.532 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [EmailIndex] ON [AspNetUsers] ([NormalizedEmail]);
+2026-07-11 23:49:27.534 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX [UserNameIndex] ON [AspNetUsers] ([NormalizedUserName]) WHERE [NormalizedUserName] IS NOT NULL;
+2026-07-11 23:49:27.536 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_IssueItems_IssueId] ON [IssueItems] ([IssueId]);
+2026-07-11 23:49:27.538 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_IssueItems_SupplyId] ON [IssueItems] ([SupplyId]);
+2026-07-11 23:49:27.545 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_Supplies_SupplyCategoryId] ON [Supplies] ([SupplyCategoryId]);
+2026-07-11 23:49:27.549 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX [IX_Supplies_SupplyCode] ON [Supplies] ([SupplyCode]);
+2026-07-11 23:49:27.552 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260711164849_InitialCreateLab06', N'10.0.9');
+2026-07-11 23:49:27.572 +07:00 [INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2026-07-11 23:59:05.785 +07:00 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-11 23:59:05.959 +07:00 [INF] Now listening on: http://localhost:5188
+2026-07-11 23:59:05.961 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-11 23:59:05.962 +07:00 [INF] Hosting environment: Development
+2026-07-11 23:59:05.963 +07:00 [INF] Content root path: C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc
+2026-07-11 23:59:11.552 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-11 23:59:11.561 +07:00 [WRN] Failed to determine the https port for redirect.
+2026-07-11 23:59:11.606 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-11 23:59:11.631 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-11 23:59:11.648 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-11 23:59:11.754 +07:00 [INF] Executed ViewResult - view Index executed in 105.949ms.
+2026-07-11 23:59:11.768 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 134.3419ms
+2026-07-11 23:59:11.770 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-11 23:59:11.774 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 225.4366ms
+2026-07-11 23:59:15.404 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies - null null
+2026-07-11 23:59:15.410 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-11 23:59:15.434 +07:00 [INF] Route matched with {action = "Index", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-11 23:59:16.478 +07:00 [WRN] Entity 'Supply' has a global query filter defined and is the required end of a relationship with the entity 'IssueItem'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-11 23:59:18.850 +07:00 [INF] Executed DbCommand (49ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-11 23:59:18.889 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-11 23:59:18.910 +07:00 [INF] Executed ViewResult - view Index executed in 21.9477ms.
+2026-07-11 23:59:18.912 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc) in 3474.8317ms
+2026-07-11 23:59:18.914 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-11 23:59:18.922 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies - 200 null text/html; charset=utf-8 3519.2289ms

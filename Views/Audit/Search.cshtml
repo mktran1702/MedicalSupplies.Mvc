@@ -1,0 +1,80 @@
+@model AuditLogSearchViewModel
+
+@{
+    ViewData["Title"] = "Audit Log Search";
+}
+
+<h2>Audit Log Search</h2>
+
+<form method="get">
+
+    <div class="row mb-3">
+
+        <div class="col-md-5">
+
+            <input asp-for="Keyword"
+                   class="form-control"
+                   placeholder="Search log..." />
+
+        </div>
+
+        <div class="col-md-2">
+
+            <button class="btn btn-primary">
+                Search
+            </button>
+
+        </div>
+
+    </div>
+
+</form>
+
+<table class="table table-bordered table-striped">
+
+    <thead>
+
+        <tr>
+            <th>Level</th>
+            <th>Message</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+@foreach (var log in Model.Logs)
+{
+        <tr>
+
+            <td>
+
+                @if (log.Level == "Information")
+                {
+                    <span class="badge bg-success">
+                        @log.Level
+                    </span>
+                }
+                else if (log.Level == "Warning")
+                {
+                    <span class="badge bg-warning text-dark">
+                        @log.Level
+                    </span>
+                }
+                else
+                {
+                    <span class="badge bg-danger">
+                        @log.Level
+                    </span>
+                }
+
+            </td>
+
+            <td>@log.Message</td>
+
+        </tr>
+}
+
+    </tbody>
+
+</table>

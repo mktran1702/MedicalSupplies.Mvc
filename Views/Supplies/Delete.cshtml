@@ -24,9 +24,13 @@
         
         <input type="hidden" name="rowVersion" value="@Convert.ToBase64String(Model.RowVersion)" />
 
-        <button type="submit" class="btn btn-danger">
-            Xác nhận xóa
-        </button>
+        @if (User.IsInRole("Admin"))
+        {
+            <button type="submit"
+                    class="btn btn-danger">
+                Xác nhận xóa
+            </button>
+        }
 
         <a asp-action="Index" class="btn btn-secondary">
             Hủy bỏ

@@ -102,5 +102,18 @@ public class SupplyRepository : ISupplyRepository
             .Where(x => x.IsDeleted)
             .ToListAsync();
     }
+
+    public async Task<List<Supply>> GetLowStockAsync()
+    {
+        return await _context.Supplies
+            .Include(x => x.SupplyCategory)
+            .Where(x =>
+                !x.IsDeleted &&
+                x.Quantity <= x.MinStock)
+            .OrderBy(x => x.Quantity)
+            .ThenBy(x => x.Name)
+            .AsNoTracking()
+            .ToListAsync();
+    }
 }
 

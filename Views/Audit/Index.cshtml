@@ -1,0 +1,128 @@
+@model MedicalSupplies.Mvc.ViewModels.SecurityDashboardViewModel
+
+@{
+    ViewData["Title"] = "Security Dashboard";
+}
+
+<h2>Security Dashboard</h2>
+
+<div class="row mb-3">
+
+    <div class="col-md-4">
+
+        <div class="alert alert-primary">
+
+            Tổng Log
+
+            <h3>@Model.TotalLogs</h3>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="alert alert-warning">
+
+            Warning
+
+            <h3>@Model.TotalWarnings</h3>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="alert alert-danger">
+
+            Error
+
+            <h3>@Model.TotalErrors</h3>
+
+        </div>
+
+    </div>
+
+</div>
+
+<form method="get">
+
+    <div class="row">
+
+        <div class="col-md-5">
+
+            <input
+                name="keyword"
+                class="form-control"
+                placeholder="Search..." />
+
+        </div>
+
+        <div class="col-md-3">
+
+            <select
+                name="level"
+                class="form-select">
+
+                <option value="">All</option>
+
+                <option>Information</option>
+
+                <option>Warning</option>
+
+                <option>Error</option>
+
+            </select>
+
+        </div>
+
+        <div class="col-md-2">
+
+            <button
+                class="btn btn-primary">
+
+                Search
+
+            </button>
+
+        </div>
+
+    </div>
+
+</form>
+
+<table class="table table-bordered table-striped mt-4">
+
+    <thead>
+
+        <tr>
+
+            <th>Time</th>
+
+            <th>Level</th>
+
+            <th>Message</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+@foreach(var item in Model.Logs)
+{
+    <tr>
+
+        <td>@item.Time</td>
+
+        <td>@item.Level</td>
+
+        <td>@item.Message</td>
+
+    </tr>
+}
+
+    </tbody>
+
+</table>

@@ -301,3 +301,30 @@ tr:nth-child(even) {
 .btn-secondary { background: #64748b; }
 .btn-secondary:hover { background: #475569; }
 .mt-3 { margin-top: 16px; }
+
+.account-info{
+    color:white;
+    margin-left:16px;
+    font-weight:600;
+}
+
+.account-role{
+    color:#ffd54f;
+    margin-right:10px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.logout-button{
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+}
+
+.logout-button:hover{
+    color:#ffd54f;
+    text-decoration:underline;
+}

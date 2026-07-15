@@ -1,0 +1,25 @@
+@{
+    ViewData["Title"] = "Không có quyền truy cập";
+}
+
+<div class="text-center mt-5">
+
+    <h1 class="text-danger">
+        403
+    </h1>
+
+    <h3>
+        Bạn không có quyền truy cập chức năng này.
+    </h3>
+
+    <p>
+        Vui lòng đăng nhập bằng tài khoản có quyền phù hợp.
+    </p>
+
+    <a asp-controller="Home"
+       asp-action="Index"
+       class="btn btn-primary">
+        Quay về Trang chủ
+    </a>
+
+</div>

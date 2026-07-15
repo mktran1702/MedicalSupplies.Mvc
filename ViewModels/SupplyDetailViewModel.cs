@@ -37,4 +37,6 @@ public class SupplyDetailViewModel
     public DateTime CreatedAt { get; set; }
 
     public byte[] RowVersion { get; set; } = Array.Empty<byte>();
+
+    public string? ImagePath { get; set; }
 }

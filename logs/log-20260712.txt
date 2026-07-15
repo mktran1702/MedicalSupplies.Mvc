@@ -1,0 +1,1132 @@
+2026-07-12 00:03:47.033 +07:00 [INF] Application is shutting down...
+2026-07-12 00:11:34.320 +07:00 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-12 00:11:34.903 +07:00 [WRN] Entity 'Supply' has a global query filter defined and is the required end of a relationship with the entity 'IssueItem'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-12 00:11:36.105 +07:00 [INF] Executed DbCommand (54ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:11:36.144 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:11:36.294 +07:00 [INF] Executed DbCommand (14ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 4000), @p2='?' (Size = 256), @p3='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetRoles] ([Id], [ConcurrencyStamp], [Name], [NormalizedName])
+VALUES (@p0, @p1, @p2, @p3);
+2026-07-12 00:11:36.329 +07:00 [INF] Executed DbCommand (17ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:11:36.333 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:11:36.346 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 4000), @p2='?' (Size = 256), @p3='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetRoles] ([Id], [ConcurrencyStamp], [Name], [NormalizedName])
+VALUES (@p0, @p1, @p2, @p3);
+2026-07-12 00:11:36.351 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:11:36.359 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:11:36.369 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 4000), @p2='?' (Size = 256), @p3='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetRoles] ([Id], [ConcurrencyStamp], [Name], [NormalizedName])
+VALUES (@p0, @p1, @p2, @p3);
+2026-07-12 00:11:36.397 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:11:36.528 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-07-12 00:11:36.536 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:11:36.592 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 256), @p4='?' (DbType = Boolean), @p5='?' (Size = 4000), @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTimeOffset), @p8='?' (Size = 256), @p9='?' (Size = 256), @p10='?' (Size = 4000), @p11='?' (Size = 4000), @p12='?' (DbType = Boolean), @p13='?' (Size = 4000), @p14='?' (DbType = Boolean), @p15='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetUsers] ([Id], [AccessFailedCount], [ConcurrencyStamp], [Email], [EmailConfirmed], [FullName], [LockoutEnabled], [LockoutEnd], [NormalizedEmail], [NormalizedUserName], [PasswordHash], [PhoneNumber], [PhoneNumberConfirmed], [SecurityStamp], [TwoFactorEnabled], [UserName])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15);
+2026-07-12 00:11:36.608 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@normalizedRoleName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedRoleName
+2026-07-12 00:11:36.651 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@p='?' (Size = 450), @p1='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[UserId], [a].[RoleId]
+FROM [AspNetUserRoles] AS [a]
+WHERE [a].[UserId] = @p AND [a].[RoleId] = @p1
+2026-07-12 00:11:36.658 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedRoleName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedRoleName
+2026-07-12 00:11:36.681 +07:00 [INF] Executed DbCommand (12ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-07-12 00:11:36.690 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:11:36.744 +07:00 [INF] Executed DbCommand (25ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 450), @p17='?' (Size = 450), @p2='?' (DbType = Int32), @p3='?' (Size = 4000), @p18='?' (Size = 4000), @p4='?' (Size = 256), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = Boolean), @p8='?' (DbType = DateTimeOffset), @p9='?' (Size = 256), @p10='?' (Size = 256), @p11='?' (Size = 4000), @p12='?' (Size = 4000), @p13='?' (DbType = Boolean), @p14='?' (Size = 4000), @p15='?' (DbType = Boolean), @p16='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [AspNetUserRoles] ([RoleId], [UserId])
+VALUES (@p0, @p1);
+UPDATE [AspNetUsers] SET [AccessFailedCount] = @p2, [ConcurrencyStamp] = @p3, [Email] = @p4, [EmailConfirmed] = @p5, [FullName] = @p6, [LockoutEnabled] = @p7, [LockoutEnd] = @p8, [NormalizedEmail] = @p9, [NormalizedUserName] = @p10, [PasswordHash] = @p11, [PhoneNumber] = @p12, [PhoneNumberConfirmed] = @p13, [SecurityStamp] = @p14, [TwoFactorEnabled] = @p15, [UserName] = @p16
+OUTPUT 1
+WHERE [Id] = @p17 AND [ConcurrencyStamp] = @p18;
+2026-07-12 00:11:36.760 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:11:36.860 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-07-12 00:11:36.865 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:11:36.874 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 256), @p4='?' (DbType = Boolean), @p5='?' (Size = 4000), @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTimeOffset), @p8='?' (Size = 256), @p9='?' (Size = 256), @p10='?' (Size = 4000), @p11='?' (Size = 4000), @p12='?' (DbType = Boolean), @p13='?' (Size = 4000), @p14='?' (DbType = Boolean), @p15='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetUsers] ([Id], [AccessFailedCount], [ConcurrencyStamp], [Email], [EmailConfirmed], [FullName], [LockoutEnabled], [LockoutEnd], [NormalizedEmail], [NormalizedUserName], [PasswordHash], [PhoneNumber], [PhoneNumberConfirmed], [SecurityStamp], [TwoFactorEnabled], [UserName])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15);
+2026-07-12 00:11:36.880 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@normalizedRoleName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedRoleName
+2026-07-12 00:11:36.890 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[@p='?' (Size = 450), @p1='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[UserId], [a].[RoleId]
+FROM [AspNetUserRoles] AS [a]
+WHERE [a].[UserId] = @p AND [a].[RoleId] = @p1
+2026-07-12 00:11:36.896 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@normalizedRoleName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedRoleName
+2026-07-12 00:11:36.904 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-07-12 00:11:36.908 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:11:36.918 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 450), @p17='?' (Size = 450), @p2='?' (DbType = Int32), @p3='?' (Size = 4000), @p18='?' (Size = 4000), @p4='?' (Size = 256), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = Boolean), @p8='?' (DbType = DateTimeOffset), @p9='?' (Size = 256), @p10='?' (Size = 256), @p11='?' (Size = 4000), @p12='?' (Size = 4000), @p13='?' (DbType = Boolean), @p14='?' (Size = 4000), @p15='?' (DbType = Boolean), @p16='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [AspNetUserRoles] ([RoleId], [UserId])
+VALUES (@p0, @p1);
+UPDATE [AspNetUsers] SET [AccessFailedCount] = @p2, [ConcurrencyStamp] = @p3, [Email] = @p4, [EmailConfirmed] = @p5, [FullName] = @p6, [LockoutEnabled] = @p7, [LockoutEnd] = @p8, [NormalizedEmail] = @p9, [NormalizedUserName] = @p10, [PasswordHash] = @p11, [PhoneNumber] = @p12, [PhoneNumberConfirmed] = @p13, [SecurityStamp] = @p14, [TwoFactorEnabled] = @p15, [UserName] = @p16
+OUTPUT 1
+WHERE [Id] = @p17 AND [ConcurrencyStamp] = @p18;
+2026-07-12 00:11:36.921 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:11:37.008 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-07-12 00:11:37.013 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:11:37.019 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 256), @p4='?' (DbType = Boolean), @p5='?' (Size = 4000), @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTimeOffset), @p8='?' (Size = 256), @p9='?' (Size = 256), @p10='?' (Size = 4000), @p11='?' (Size = 4000), @p12='?' (DbType = Boolean), @p13='?' (Size = 4000), @p14='?' (DbType = Boolean), @p15='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetUsers] ([Id], [AccessFailedCount], [ConcurrencyStamp], [Email], [EmailConfirmed], [FullName], [LockoutEnabled], [LockoutEnd], [NormalizedEmail], [NormalizedUserName], [PasswordHash], [PhoneNumber], [PhoneNumberConfirmed], [SecurityStamp], [TwoFactorEnabled], [UserName])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15);
+2026-07-12 00:11:37.025 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedRoleName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedRoleName
+2026-07-12 00:11:37.031 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@p='?' (Size = 450), @p1='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[UserId], [a].[RoleId]
+FROM [AspNetUserRoles] AS [a]
+WHERE [a].[UserId] = @p AND [a].[RoleId] = @p1
+2026-07-12 00:11:37.038 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@normalizedRoleName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedRoleName
+2026-07-12 00:11:37.042 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-07-12 00:11:37.048 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:11:37.058 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 450), @p17='?' (Size = 450), @p2='?' (DbType = Int32), @p3='?' (Size = 4000), @p18='?' (Size = 4000), @p4='?' (Size = 256), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = Boolean), @p8='?' (DbType = DateTimeOffset), @p9='?' (Size = 256), @p10='?' (Size = 256), @p11='?' (Size = 4000), @p12='?' (Size = 4000), @p13='?' (DbType = Boolean), @p14='?' (Size = 4000), @p15='?' (DbType = Boolean), @p16='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [AspNetUserRoles] ([RoleId], [UserId])
+VALUES (@p0, @p1);
+UPDATE [AspNetUsers] SET [AccessFailedCount] = @p2, [ConcurrencyStamp] = @p3, [Email] = @p4, [EmailConfirmed] = @p5, [FullName] = @p6, [LockoutEnabled] = @p7, [LockoutEnd] = @p8, [NormalizedEmail] = @p9, [NormalizedUserName] = @p10, [PasswordHash] = @p11, [PhoneNumber] = @p12, [PhoneNumberConfirmed] = @p13, [SecurityStamp] = @p14, [TwoFactorEnabled] = @p15, [UserName] = @p16
+OUTPUT 1
+WHERE [Id] = @p17 AND [ConcurrencyStamp] = @p18;
+2026-07-12 00:11:37.131 +07:00 [INF] Now listening on: http://localhost:5188
+2026-07-12 00:11:37.134 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-12 00:11:37.136 +07:00 [INF] Hosting environment: Development
+2026-07-12 00:11:37.137 +07:00 [INF] Content root path: C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc
+2026-07-12 00:11:42.225 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:11:42.236 +07:00 [WRN] Failed to determine the https port for redirect.
+2026-07-12 00:11:42.291 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:42.307 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:11:42.324 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:11:42.411 +07:00 [INF] Executed ViewResult - view Index executed in 87.9046ms.
+2026-07-12 00:11:42.419 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 108.7156ms
+2026-07-12 00:11:42.420 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:42.423 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 201.5593ms
+2026-07-12 00:11:45.703 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies - null null
+2026-07-12 00:11:45.709 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:45.728 +07:00 [INF] Route matched with {action = "Index", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:11:45.969 +07:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:11:45.994 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:11:46.026 +07:00 [INF] Executed ViewResult - view Index executed in 34.9165ms.
+2026-07-12 00:11:46.030 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc) in 299.5222ms
+2026-07-12 00:11:46.032 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:46.040 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies - 200 null text/html; charset=utf-8 336.7666ms
+2026-07-12 00:11:48.499 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:11:48.507 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:48.509 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:11:48.511 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:11:48.513 +07:00 [INF] Executed ViewResult - view Index executed in 2.2512ms.
+2026-07-12 00:11:48.515 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 3.9979ms
+2026-07-12 00:11:48.516 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:48.517 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 18.1033ms
+2026-07-12 00:11:49.635 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:11:49.637 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:49.638 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:11:49.639 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:11:49.643 +07:00 [INF] Executed ViewResult - view Index executed in 3.3967ms.
+2026-07-12 00:11:49.646 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 7.0309ms
+2026-07-12 00:11:49.648 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:49.650 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 15.225ms
+2026-07-12 00:11:51.230 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies - null null
+2026-07-12 00:11:51.233 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:51.234 +07:00 [INF] Route matched with {action = "Index", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:11:51.268 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:11:51.272 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:11:51.277 +07:00 [INF] Executed ViewResult - view Index executed in 5.7026ms.
+2026-07-12 00:11:51.279 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc) in 42.8803ms
+2026-07-12 00:11:51.281 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:51.283 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies - 200 null text/html; charset=utf-8 52.9484ms
+2026-07-12 00:11:52.328 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Stats - null null
+2026-07-12 00:11:52.331 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc)'
+2026-07-12 00:11:52.333 +07:00 [INF] Route matched with {action = "Stats", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Stats() on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:11:52.346 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:11:52.355 +07:00 [INF] Executing ViewResult, running view Stats.
+2026-07-12 00:11:52.366 +07:00 [INF] Executed ViewResult - view Stats executed in 11.866ms.
+2026-07-12 00:11:52.367 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc) in 32.6512ms
+2026-07-12 00:11:52.368 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc)'
+2026-07-12 00:11:52.369 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Stats - 200 null text/html; charset=utf-8 41.6856ms
+2026-07-12 00:11:54.151 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Search - null null
+2026-07-12 00:11:54.155 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc)'
+2026-07-12 00:11:54.159 +07:00 [INF] Route matched with {action = "Search", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(System.String, System.Nullable`1[System.Decimal], System.String) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:11:54.167 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:11:54.171 +07:00 [INF] Executing ViewResult, running view Search.
+2026-07-12 00:11:54.237 +07:00 [INF] Executed ViewResult - view Search executed in 67.0174ms.
+2026-07-12 00:11:54.239 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc) in 78.3233ms
+2026-07-12 00:11:54.241 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc)'
+2026-07-12 00:11:54.243 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Search - 200 null text/html; charset=utf-8 91.9203ms
+2026-07-12 00:11:55.421 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Create - null null
+2026-07-12 00:11:55.427 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:11:55.431 +07:00 [INF] Route matched with {action = "Create", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create() on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:11:55.436 +07:00 [INF] Executing ViewResult, running view Create.
+2026-07-12 00:11:55.520 +07:00 [INF] Executed ViewResult - view Create executed in 85.1232ms.
+2026-07-12 00:11:55.522 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc) in 88.6788ms
+2026-07-12 00:11:55.524 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:11:55.526 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Create - 200 null text/html; charset=utf-8 105.4999ms
+2026-07-12 00:11:55.529 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js - null null
+2026-07-12 00:11:55.530 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/lib/jquery-validation/dist/jquery.validate.min.js - null null
+2026-07-12 00:11:55.542 +07:00 [INF] The file /lib/jquery-validation/dist/jquery.validate.min.js was not modified
+2026-07-12 00:11:55.542 +07:00 [INF] The file /lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js was not modified
+2026-07-12 00:11:55.543 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/lib/jquery-validation/dist/jquery.validate.min.js - 304 null text/javascript 12.8744ms
+2026-07-12 00:11:55.543 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js - 304 null text/javascript 13.9211ms
+2026-07-12 00:11:57.701 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Filter - null null
+2026-07-12 00:11:57.704 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Filter (MedicalSupplies.Mvc)'
+2026-07-12 00:11:57.712 +07:00 [INF] Route matched with {action = "Filter", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Filter(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:11:57.721 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:11:57.726 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:11:57.729 +07:00 [INF] Executed ViewResult - view Index executed in 2.2178ms.
+2026-07-12 00:11:57.731 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Filter (MedicalSupplies.Mvc) in 16.8885ms
+2026-07-12 00:11:57.732 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Filter (MedicalSupplies.Mvc)'
+2026-07-12 00:11:57.734 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Filter - 200 null text/html; charset=utf-8 32.226ms
+2026-07-12 00:11:58.498 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Categories - null null
+2026-07-12 00:11:58.500 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:58.508 +07:00 [INF] Route matched with {action = "Index", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MedicalSupplies.Mvc.Controllers.CategoriesController (MedicalSupplies.Mvc).
+2026-07-12 00:11:58.588 +07:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Name], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[LastUpdatedAt], [s1].[MinStock], [s1].[Name], [s1].[Quantity], [s1].[RowVersion], [s1].[Supplier], [s1].[SupplyCategoryId], [s1].[SupplyCode], [s1].[UnitPrice]
+FROM [SupplyCategories] AS [s]
+LEFT JOIN (
+    SELECT [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[LastUpdatedAt], [s0].[MinStock], [s0].[Name], [s0].[Quantity], [s0].[RowVersion], [s0].[Supplier], [s0].[SupplyCategoryId], [s0].[SupplyCode], [s0].[UnitPrice]
+    FROM [Supplies] AS [s0]
+    WHERE [s0].[IsDeleted] = CAST(0 AS bit)
+) AS [s1] ON [s].[Id] = [s1].[SupplyCategoryId]
+ORDER BY [s].[Id]
+2026-07-12 00:11:58.600 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:11:58.612 +07:00 [INF] Executed ViewResult - view Index executed in 12.4757ms.
+2026-07-12 00:11:58.613 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc) in 103.4863ms
+2026-07-12 00:11:58.614 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:11:58.616 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Categories - 200 null text/html; charset=utf-8 117.8962ms
+2026-07-12 00:11:59.491 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Issues/Create - null null
+2026-07-12 00:11:59.494 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:11:59.500 +07:00 [INF] Route matched with {action = "Create", controller = "Issues"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller MedicalSupplies.Mvc.Controllers.IssuesController (MedicalSupplies.Mvc).
+2026-07-12 00:11:59.521 +07:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:11:59.588 +07:00 [INF] Executing ViewResult, running view Create.
+2026-07-12 00:11:59.641 +07:00 [INF] Executed ViewResult - view Create executed in 54.6104ms.
+2026-07-12 00:11:59.643 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc) in 141.7563ms
+2026-07-12 00:11:59.645 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:11:59.647 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Issues/Create - 200 null text/html; charset=utf-8 155.7139ms
+2026-07-12 00:12:01.077 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/DataHealth - null null
+2026-07-12 00:12:01.080 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:12:01.082 +07:00 [INF] Route matched with {action = "Index", controller = "DataHealth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.DataHealthController (MedicalSupplies.Mvc).
+2026-07-12 00:12:01.110 +07:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-12 00:12:01.154 +07:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Supplies] AS [s]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:12:01.166 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [SupplyCategories] AS [s]
+2026-07-12 00:12:01.176 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Issues] AS [i]
+2026-07-12 00:12:01.180 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:12:01.193 +07:00 [INF] Executed ViewResult - view Index executed in 13.5791ms.
+2026-07-12 00:12:01.195 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc) in 110.5688ms
+2026-07-12 00:12:01.197 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:12:01.199 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/DataHealth - 200 null text/html; charset=utf-8 122.0145ms
+2026-07-12 00:12:27.739 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:12:27.741 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:12:27.741 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:12:27.742 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:12:27.743 +07:00 [INF] Executed ViewResult - view Index executed in 1.1138ms.
+2026-07-12 00:12:27.744 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 2.2966ms
+2026-07-12 00:12:27.746 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:12:27.747 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 8.1106ms
+2026-07-12 00:12:47.062 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Login - null null
+2026-07-12 00:12:47.064 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:12:47.067 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:12:47.084 +07:00 [INF] Executing ViewResult, running view Login.
+2026-07-12 00:12:47.122 +07:00 [INF] Executed ViewResult - view Login executed in 38.9406ms.
+2026-07-12 00:12:47.123 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 53.7323ms
+2026-07-12 00:12:47.124 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:12:47.126 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Login - 200 null text/html; charset=utf-8 63.5793ms
+2026-07-12 00:15:30.276 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5188/Account/Login - application/x-www-form-urlencoded 275
+2026-07-12 00:15:30.279 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:15:30.292 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MedicalSupplies.Mvc.ViewModels.Account.LoginViewModel, System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:15:30.355 +07:00 [INF] Executed DbCommand (10ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-07-12 00:15:30.590 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@user_Id='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id], [a].[ClaimType], [a].[ClaimValue], [a].[UserId]
+FROM [AspNetUserClaims] AS [a]
+WHERE [a].[UserId] = @user_Id
+2026-07-12 00:15:30.621 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[@userId='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @userId
+2026-07-12 00:15:30.628 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:15:30.641 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@role_Id='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[ClaimType], [a].[ClaimValue]
+FROM [AspNetRoleClaims] AS [a]
+WHERE [a].[RoleId] = @role_Id
+2026-07-12 00:15:30.654 +07:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2026-07-12 00:15:30.659 +07:00 [INF] Executing RedirectResult, redirecting to /.
+2026-07-12 00:15:30.660 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 366.5688ms
+2026-07-12 00:15:30.662 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:15:30.663 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5188/Account/Login - 302 0 null 387.3043ms
+2026-07-12 00:15:30.671 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:15:30.681 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:15:30.682 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:15:30.684 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:15:30.686 +07:00 [INF] Executed ViewResult - view Index executed in 1.7093ms.
+2026-07-12 00:15:30.687 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 3.268ms
+2026-07-12 00:15:30.689 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:15:30.692 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 20.851ms
+2026-07-12 00:15:36.952 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Login - null null
+2026-07-12 00:15:36.958 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:15:36.959 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:15:36.965 +07:00 [INF] Executing RedirectResult, redirecting to /.
+2026-07-12 00:15:36.966 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 5.1965ms
+2026-07-12 00:15:36.968 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:15:36.969 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Login - 302 0 null 16.2842ms
+2026-07-12 00:15:48.281 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Login - null null
+2026-07-12 00:15:48.291 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:15:48.292 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:15:48.295 +07:00 [INF] Executing RedirectResult, redirecting to /.
+2026-07-12 00:15:48.295 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 1.9637ms
+2026-07-12 00:15:48.297 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:15:48.298 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Login - 302 0 null 17.0503ms
+2026-07-12 00:15:48.301 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:15:48.303 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:15:48.304 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:15:48.305 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:15:48.306 +07:00 [INF] Executed ViewResult - view Index executed in 1.0091ms.
+2026-07-12 00:15:48.307 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 1.9652ms
+2026-07-12 00:15:48.309 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:15:48.310 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 8.8248ms
+2026-07-12 00:15:53.219 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Login - null null
+2026-07-12 00:15:53.221 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:15:53.222 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:15:53.224 +07:00 [INF] Executing RedirectResult, redirecting to /.
+2026-07-12 00:15:53.225 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 1.0045ms
+2026-07-12 00:15:53.226 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:15:53.226 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Login - 302 0 null 7.5736ms
+2026-07-12 00:15:53.229 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:15:53.232 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:15:53.233 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:15:53.236 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:15:53.237 +07:00 [INF] Executed ViewResult - view Index executed in 1.9266ms.
+2026-07-12 00:15:53.239 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 3.4315ms
+2026-07-12 00:15:53.240 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:15:53.241 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 11.1748ms
+2026-07-12 00:16:08.546 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Register - null null
+2026-07-12 00:16:08.549 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:16:08.550 +07:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:16:08.552 +07:00 [INF] Executing RedirectResult, redirecting to /.
+2026-07-12 00:16:08.553 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc) in 1.3179ms
+2026-07-12 00:16:08.554 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:16:08.556 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Register - 302 0 null 9.3319ms
+2026-07-12 00:16:08.560 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:16:08.562 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:16:08.564 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:16:08.566 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:16:08.567 +07:00 [INF] Executed ViewResult - view Index executed in 1.388ms.
+2026-07-12 00:16:08.568 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 2.4569ms
+2026-07-12 00:16:08.570 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:16:08.571 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 11.0057ms
+2026-07-12 00:16:28.806 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/AccessDenied - null null
+2026-07-12 00:16:28.808 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc)'
+2026-07-12 00:16:28.810 +07:00 [INF] Route matched with {action = "AccessDenied", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AccessDenied() on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:16:28.813 +07:00 [INF] Executing ViewResult, running view AccessDenied.
+2026-07-12 00:16:28.824 +07:00 [INF] Executed ViewResult - view AccessDenied executed in 12.2957ms.
+2026-07-12 00:16:28.827 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc) in 14.6271ms
+2026-07-12 00:16:28.829 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc)'
+2026-07-12 00:16:28.830 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/AccessDenied - 200 null text/html; charset=utf-8 23.983ms
+2026-07-12 00:16:36.431 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:16:36.433 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:16:36.434 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:16:36.436 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:16:36.438 +07:00 [INF] Executed ViewResult - view Index executed in 1.4989ms.
+2026-07-12 00:16:36.439 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 2.6569ms
+2026-07-12 00:16:36.440 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:16:36.442 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 10.7116ms
+2026-07-12 00:21:46.330 +07:00 [INF] Application is shutting down...
+2026-07-12 00:22:19.133 +07:00 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-12 00:22:19.702 +07:00 [WRN] Entity 'Supply' has a global query filter defined and is the required end of a relationship with the entity 'IssueItem'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-12 00:22:20.551 +07:00 [INF] Executed DbCommand (66ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:22:20.622 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:22:20.625 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:22:20.641 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:22:20.669 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:22:20.671 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:22:20.727 +07:00 [INF] Now listening on: http://localhost:5188
+2026-07-12 00:22:20.729 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-12 00:22:20.730 +07:00 [INF] Hosting environment: Development
+2026-07-12 00:22:20.731 +07:00 [INF] Content root path: C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc
+2026-07-12 00:22:47.603 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:22:47.615 +07:00 [WRN] Failed to determine the https port for redirect.
+2026-07-12 00:22:47.690 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:22:47.700 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:22:47.722 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:22:47.832 +07:00 [INF] Executed ViewResult - view Index executed in 114.4613ms.
+2026-07-12 00:22:47.839 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 134.7396ms
+2026-07-12 00:22:47.840 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:22:47.844 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 242.4288ms
+2026-07-12 00:25:42.063 +07:00 [INF] Application is shutting down...
+2026-07-12 00:25:57.965 +07:00 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-12 00:25:58.464 +07:00 [WRN] Entity 'Supply' has a global query filter defined and is the required end of a relationship with the entity 'IssueItem'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-12 00:25:59.084 +07:00 [INF] Executed DbCommand (41ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:25:59.162 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:25:59.166 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 00:25:59.182 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:25:59.212 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:25:59.215 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 00:25:59.269 +07:00 [INF] Now listening on: http://localhost:5188
+2026-07-12 00:25:59.271 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-12 00:25:59.272 +07:00 [INF] Hosting environment: Development
+2026-07-12 00:25:59.274 +07:00 [INF] Content root path: C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc
+2026-07-12 00:26:13.111 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:26:13.117 +07:00 [WRN] Failed to determine the https port for redirect.
+2026-07-12 00:26:13.163 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:26:13.170 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:26:13.184 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:26:13.252 +07:00 [INF] Executed ViewResult - view Index executed in 71.2234ms.
+2026-07-12 00:26:13.257 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 84.9718ms
+2026-07-12 00:26:13.259 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:26:13.260 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - null null
+2026-07-12 00:26:13.262 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 152.625ms
+2026-07-12 00:26:13.296 +07:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\wwwroot\css\site.css'
+2026-07-12 00:26:13.300 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - 200 8236 text/css 40.1592ms
+2026-07-12 00:26:17.481 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5188/Account/Logout - application/x-www-form-urlencoded 225
+2026-07-12 00:26:17.514 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Logout (MedicalSupplies.Mvc)'
+2026-07-12 00:26:17.530 +07:00 [INF] Route matched with {action = "Logout", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:26:17.551 +07:00 [INF] AuthenticationScheme: Identity.Application signed out.
+2026-07-12 00:26:17.557 +07:00 [INF] AuthenticationScheme: Identity.External signed out.
+2026-07-12 00:26:17.559 +07:00 [INF] AuthenticationScheme: Identity.TwoFactorUserId signed out.
+2026-07-12 00:26:17.562 +07:00 [INF] Executing RedirectResult, redirecting to /Account/Login.
+2026-07-12 00:26:17.564 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Logout (MedicalSupplies.Mvc) in 30.5788ms
+2026-07-12 00:26:17.566 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Logout (MedicalSupplies.Mvc)'
+2026-07-12 00:26:17.568 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5188/Account/Logout - 302 0 null 86.9237ms
+2026-07-12 00:26:17.573 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Login - null null
+2026-07-12 00:26:17.582 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:26:17.593 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:26:17.625 +07:00 [INF] Executing ViewResult, running view Login.
+2026-07-12 00:26:17.699 +07:00 [INF] Executed ViewResult - view Login executed in 74.9947ms.
+2026-07-12 00:26:17.701 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 105.838ms
+2026-07-12 00:26:17.705 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:26:17.707 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Login - 200 null text/html; charset=utf-8 133.8217ms
+2026-07-12 00:26:21.861 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Register - null null
+2026-07-12 00:26:21.864 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:26:21.866 +07:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:26:21.876 +07:00 [INF] Executing ViewResult, running view Register.
+2026-07-12 00:26:21.910 +07:00 [INF] Executed ViewResult - view Register executed in 35.0279ms.
+2026-07-12 00:26:21.911 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc) in 43.91ms
+2026-07-12 00:26:21.914 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:26:21.916 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Register - 200 null text/html; charset=utf-8 54.5204ms
+2026-07-12 00:26:21.924 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - null null
+2026-07-12 00:26:21.927 +07:00 [INF] The file /css/site.css was not modified
+2026-07-12 00:26:21.928 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - 304 null text/css 4.6636ms
+2026-07-12 00:26:24.825 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5188/Account/Register - application/x-www-form-urlencoded 226
+2026-07-12 00:26:24.827 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:26:24.841 +07:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MedicalSupplies.Mvc.ViewModels.Account.RegisterViewModel) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:26:24.864 +07:00 [INF] Executing ViewResult, running view Register.
+2026-07-12 00:26:24.871 +07:00 [INF] Executed ViewResult - view Register executed in 7.4993ms.
+2026-07-12 00:26:24.873 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc) in 29.8678ms
+2026-07-12 00:26:24.875 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:26:24.877 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5188/Account/Register - 200 null text/html; charset=utf-8 52.1552ms
+2026-07-12 00:26:26.905 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Login - null null
+2026-07-12 00:26:26.907 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:26:26.908 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:26:26.911 +07:00 [INF] Executing ViewResult, running view Login.
+2026-07-12 00:26:26.915 +07:00 [INF] Executed ViewResult - view Login executed in 4.264ms.
+2026-07-12 00:26:26.917 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 6.4429ms
+2026-07-12 00:26:26.918 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:26:26.920 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Login - 200 null text/html; charset=utf-8 14.6601ms
+2026-07-12 00:26:35.118 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/AccessDenied - null null
+2026-07-12 00:26:35.123 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc)'
+2026-07-12 00:26:35.127 +07:00 [INF] Route matched with {action = "AccessDenied", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AccessDenied() on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:26:35.131 +07:00 [INF] Executing ViewResult, running view AccessDenied.
+2026-07-12 00:26:35.144 +07:00 [INF] Executed ViewResult - view AccessDenied executed in 13.9139ms.
+2026-07-12 00:26:35.146 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc) in 16.5474ms
+2026-07-12 00:26:35.147 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc)'
+2026-07-12 00:26:35.148 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/AccessDenied - 200 null text/html; charset=utf-8 31.1243ms
+2026-07-12 00:26:35.153 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - null null
+2026-07-12 00:26:35.156 +07:00 [INF] The file /css/site.css was not modified
+2026-07-12 00:26:35.157 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - 304 null text/css 3.7756ms
+2026-07-12 00:26:37.597 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:26:37.602 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:26:37.605 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:26:37.608 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:26:37.612 +07:00 [INF] Executed ViewResult - view Index executed in 3.5422ms.
+2026-07-12 00:26:37.614 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 5.9128ms
+2026-07-12 00:26:37.616 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:26:37.619 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 21.3435ms
+2026-07-12 00:26:43.020 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Register - null null
+2026-07-12 00:26:43.025 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:26:43.027 +07:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:26:43.030 +07:00 [INF] Executing ViewResult, running view Register.
+2026-07-12 00:26:43.035 +07:00 [INF] Executed ViewResult - view Register executed in 5.0876ms.
+2026-07-12 00:26:43.037 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc) in 7.0029ms
+2026-07-12 00:26:43.039 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:26:43.043 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Register - 200 null text/html; charset=utf-8 22.0834ms
+2026-07-12 00:28:28.159 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Login - null null
+2026-07-12 00:28:28.161 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:28:28.162 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:28:28.165 +07:00 [INF] Executing ViewResult, running view Login.
+2026-07-12 00:28:28.168 +07:00 [INF] Executed ViewResult - view Login executed in 3.2626ms.
+2026-07-12 00:28:28.170 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 5.8902ms
+2026-07-12 00:28:28.172 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:28:28.173 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Login - 200 null text/html; charset=utf-8 13.932ms
+2026-07-12 00:28:28.183 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - null null
+2026-07-12 00:28:28.185 +07:00 [INF] The file /css/site.css was not modified
+2026-07-12 00:28:28.187 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - 304 null text/css 4.4887ms
+2026-07-12 00:28:29.845 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Register - null null
+2026-07-12 00:28:29.852 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:28:29.855 +07:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:28:29.860 +07:00 [INF] Executing ViewResult, running view Register.
+2026-07-12 00:28:29.866 +07:00 [INF] Executed ViewResult - view Register executed in 6.0101ms.
+2026-07-12 00:28:29.869 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc) in 10.1433ms
+2026-07-12 00:28:29.874 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:28:29.877 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Register - 200 null text/html; charset=utf-8 31.8822ms
+2026-07-12 00:28:31.286 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5188/Account/Register - application/x-www-form-urlencoded 226
+2026-07-12 00:28:31.290 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:28:31.292 +07:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MedicalSupplies.Mvc.ViewModels.Account.RegisterViewModel) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:28:31.298 +07:00 [INF] Executing ViewResult, running view Register.
+2026-07-12 00:28:31.301 +07:00 [INF] Executed ViewResult - view Register executed in 3.5559ms.
+2026-07-12 00:28:31.303 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc) in 8.7731ms
+2026-07-12 00:28:31.305 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:28:31.308 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5188/Account/Register - 200 null text/html; charset=utf-8 21.9941ms
+2026-07-12 00:28:32.489 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:28:32.491 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:32.492 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:28:32.493 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:28:32.495 +07:00 [INF] Executed ViewResult - view Index executed in 2.2005ms.
+2026-07-12 00:28:32.497 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 4.0231ms
+2026-07-12 00:28:32.499 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:32.500 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 10.728ms
+2026-07-12 00:28:34.188 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies - null null
+2026-07-12 00:28:34.193 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:34.209 +07:00 [INF] Route matched with {action = "Index", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:28:34.462 +07:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:28:34.485 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:28:34.506 +07:00 [INF] Executed ViewResult - view Index executed in 22.5455ms.
+2026-07-12 00:28:34.509 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc) in 296.9593ms
+2026-07-12 00:28:34.511 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:34.519 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies - 200 null text/html; charset=utf-8 330.1444ms
+2026-07-12 00:28:37.465 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:28:37.468 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:37.469 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:28:37.473 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:28:37.479 +07:00 [INF] Executed ViewResult - view Index executed in 6.7841ms.
+2026-07-12 00:28:37.483 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 10.8255ms
+2026-07-12 00:28:37.485 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:37.487 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 21.8326ms
+2026-07-12 00:28:42.270 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Login - null null
+2026-07-12 00:28:42.272 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:28:42.273 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:28:42.275 +07:00 [INF] Executing ViewResult, running view Login.
+2026-07-12 00:28:42.279 +07:00 [INF] Executed ViewResult - view Login executed in 3.4247ms.
+2026-07-12 00:28:42.281 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 7.0401ms
+2026-07-12 00:28:42.283 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 00:28:42.284 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Login - 200 null text/html; charset=utf-8 13.8627ms
+2026-07-12 00:28:43.594 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Register - null null
+2026-07-12 00:28:43.601 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:28:43.603 +07:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 00:28:43.607 +07:00 [INF] Executing ViewResult, running view Register.
+2026-07-12 00:28:43.609 +07:00 [INF] Executed ViewResult - view Register executed in 2.5354ms.
+2026-07-12 00:28:43.612 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc) in 5.4766ms
+2026-07-12 00:28:43.614 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Register (MedicalSupplies.Mvc)'
+2026-07-12 00:28:43.618 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Register - 200 null text/html; charset=utf-8 23.4406ms
+2026-07-12 00:28:44.794 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Trash - null null
+2026-07-12 00:28:44.796 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Trash (MedicalSupplies.Mvc)'
+2026-07-12 00:28:44.805 +07:00 [INF] Route matched with {action = "Trash", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Trash() on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:28:44.839 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(1 AS bit)
+2026-07-12 00:28:44.843 +07:00 [INF] Executing ViewResult, running view Trash.
+2026-07-12 00:28:44.855 +07:00 [INF] Executed ViewResult - view Trash executed in 12.1785ms.
+2026-07-12 00:28:44.856 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Trash (MedicalSupplies.Mvc) in 49.8117ms
+2026-07-12 00:28:44.858 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Trash (MedicalSupplies.Mvc)'
+2026-07-12 00:28:44.859 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Trash - 200 null text/html; charset=utf-8 65.4616ms
+2026-07-12 00:28:45.870 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/DataHealth - null null
+2026-07-12 00:28:45.873 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:45.875 +07:00 [INF] Route matched with {action = "Index", controller = "DataHealth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.DataHealthController (MedicalSupplies.Mvc).
+2026-07-12 00:28:45.888 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-12 00:28:45.935 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Supplies] AS [s]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:28:45.948 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [SupplyCategories] AS [s]
+2026-07-12 00:28:45.960 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Issues] AS [i]
+2026-07-12 00:28:45.964 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:28:45.976 +07:00 [INF] Executed ViewResult - view Index executed in 12.9001ms.
+2026-07-12 00:28:45.978 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc) in 100.6701ms
+2026-07-12 00:28:45.980 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.DataHealthController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:45.982 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/DataHealth - 200 null text/html; charset=utf-8 112.6085ms
+2026-07-12 00:28:47.191 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Issues/Create - null null
+2026-07-12 00:28:47.195 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:28:47.202 +07:00 [INF] Route matched with {action = "Create", controller = "Issues"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller MedicalSupplies.Mvc.Controllers.IssuesController (MedicalSupplies.Mvc).
+2026-07-12 00:28:47.215 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:28:47.260 +07:00 [INF] Executing ViewResult, running view Create.
+2026-07-12 00:28:47.328 +07:00 [INF] Executed ViewResult - view Create executed in 69.0706ms.
+2026-07-12 00:28:47.330 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc) in 126.6253ms
+2026-07-12 00:28:47.332 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.IssuesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:28:47.333 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Issues/Create - 200 null text/html; charset=utf-8 142.2568ms
+2026-07-12 00:28:48.260 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Categories - null null
+2026-07-12 00:28:48.262 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:48.270 +07:00 [INF] Route matched with {action = "Index", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller MedicalSupplies.Mvc.Controllers.CategoriesController (MedicalSupplies.Mvc).
+2026-07-12 00:28:48.328 +07:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Name], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[LastUpdatedAt], [s1].[MinStock], [s1].[Name], [s1].[Quantity], [s1].[RowVersion], [s1].[Supplier], [s1].[SupplyCategoryId], [s1].[SupplyCode], [s1].[UnitPrice]
+FROM [SupplyCategories] AS [s]
+LEFT JOIN (
+    SELECT [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[LastUpdatedAt], [s0].[MinStock], [s0].[Name], [s0].[Quantity], [s0].[RowVersion], [s0].[Supplier], [s0].[SupplyCategoryId], [s0].[SupplyCode], [s0].[UnitPrice]
+    FROM [Supplies] AS [s0]
+    WHERE [s0].[IsDeleted] = CAST(0 AS bit)
+) AS [s1] ON [s].[Id] = [s1].[SupplyCategoryId]
+ORDER BY [s].[Id]
+2026-07-12 00:28:48.337 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:28:48.352 +07:00 [INF] Executed ViewResult - view Index executed in 15.5001ms.
+2026-07-12 00:28:48.355 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc) in 81.8781ms
+2026-07-12 00:28:48.356 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.CategoriesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:48.357 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Categories - 200 null text/html; charset=utf-8 96.9932ms
+2026-07-12 00:28:49.404 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Filter - null null
+2026-07-12 00:28:49.408 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Filter (MedicalSupplies.Mvc)'
+2026-07-12 00:28:49.416 +07:00 [INF] Route matched with {action = "Filter", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Filter(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:28:49.428 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:28:49.431 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:28:49.433 +07:00 [INF] Executed ViewResult - view Index executed in 2.9077ms.
+2026-07-12 00:28:49.436 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Filter (MedicalSupplies.Mvc) in 18.209ms
+2026-07-12 00:28:49.438 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Filter (MedicalSupplies.Mvc)'
+2026-07-12 00:28:49.439 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Filter - 200 null text/html; charset=utf-8 34.9909ms
+2026-07-12 00:28:49.447 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - null null
+2026-07-12 00:28:49.449 +07:00 [INF] The file /css/site.css was not modified
+2026-07-12 00:28:49.450 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - 304 null text/css 3.3451ms
+2026-07-12 00:28:50.807 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Create - null null
+2026-07-12 00:28:50.815 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:28:50.819 +07:00 [INF] Route matched with {action = "Create", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create() on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:28:50.824 +07:00 [INF] Executing ViewResult, running view Create.
+2026-07-12 00:28:50.885 +07:00 [INF] Executed ViewResult - view Create executed in 61.547ms.
+2026-07-12 00:28:50.887 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc) in 64.229ms
+2026-07-12 00:28:50.889 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:28:50.891 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Create - 200 null text/html; charset=utf-8 83.6694ms
+2026-07-12 00:28:51.815 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Search - null null
+2026-07-12 00:28:51.817 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc)'
+2026-07-12 00:28:51.819 +07:00 [INF] Route matched with {action = "Search", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(System.String, System.Nullable`1[System.Decimal], System.String) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:28:51.833 +07:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:28:51.837 +07:00 [INF] Executing ViewResult, running view Search.
+2026-07-12 00:28:51.886 +07:00 [INF] Executed ViewResult - view Search executed in 49.5237ms.
+2026-07-12 00:28:51.887 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc) in 65.9007ms
+2026-07-12 00:28:51.889 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Search (MedicalSupplies.Mvc)'
+2026-07-12 00:28:51.892 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Search - 200 null text/html; charset=utf-8 76.6049ms
+2026-07-12 00:28:52.878 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Stats - null null
+2026-07-12 00:28:52.884 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc)'
+2026-07-12 00:28:52.889 +07:00 [INF] Route matched with {action = "Stats", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Stats() on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:28:52.906 +07:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:28:52.915 +07:00 [INF] Executing ViewResult, running view Stats.
+2026-07-12 00:28:52.932 +07:00 [INF] Executed ViewResult - view Stats executed in 17.3108ms.
+2026-07-12 00:28:52.934 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc) in 40.8657ms
+2026-07-12 00:28:52.935 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc)'
+2026-07-12 00:28:52.937 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Stats - 200 null text/html; charset=utf-8 59.3223ms
+2026-07-12 00:28:53.948 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies - null null
+2026-07-12 00:28:53.951 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:53.952 +07:00 [INF] Route matched with {action = "Index", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:28:53.962 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:28:53.964 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:28:53.966 +07:00 [INF] Executed ViewResult - view Index executed in 1.583ms.
+2026-07-12 00:28:53.968 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc) in 14.5698ms
+2026-07-12 00:28:53.976 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:53.978 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies - 200 null text/html; charset=utf-8 29.3646ms
+2026-07-12 00:28:55.060 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 00:28:55.062 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:55.063 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 00:28:55.065 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:28:55.067 +07:00 [INF] Executed ViewResult - view Index executed in 2.0297ms.
+2026-07-12 00:28:55.068 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 3.0173ms
+2026-07-12 00:28:55.069 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:28:55.069 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 9.2384ms
+2026-07-12 00:30:10.050 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Create - null null
+2026-07-12 00:30:10.052 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:30:10.053 +07:00 [INF] Route matched with {action = "Create", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create() on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:30:10.055 +07:00 [INF] Executing ViewResult, running view Create.
+2026-07-12 00:30:10.061 +07:00 [INF] Executed ViewResult - view Create executed in 6.0518ms.
+2026-07-12 00:30:10.065 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc) in 9.8649ms
+2026-07-12 00:30:10.067 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:30:10.071 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - null null
+2026-07-12 00:30:10.074 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Create - 200 null text/html; charset=utf-8 24.0258ms
+2026-07-12 00:30:10.076 +07:00 [INF] The file /css/site.css was not modified
+2026-07-12 00:30:10.082 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - 304 null text/css 10.8899ms
+2026-07-12 00:30:21.922 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5188/Supplies/Create - application/x-www-form-urlencoded 297
+2026-07-12 00:30:21.924 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:30:21.927 +07:00 [INF] Route matched with {action = "Create", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create(MedicalSupplies.Mvc.ViewModels.SupplyCreateViewModel) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:30:21.936 +07:00 [INF] Executing ViewResult, running view Create.
+2026-07-12 00:30:21.940 +07:00 [INF] Executed ViewResult - view Create executed in 3.9937ms.
+2026-07-12 00:30:21.940 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc) in 11.2317ms
+2026-07-12 00:30:21.941 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:30:21.943 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5188/Supplies/Create - 200 null text/html; charset=utf-8 20.7289ms
+2026-07-12 00:30:41.819 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5188/Supplies/Create - application/x-www-form-urlencoded 300
+2026-07-12 00:30:41.823 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:30:41.825 +07:00 [INF] Route matched with {action = "Create", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create(MedicalSupplies.Mvc.ViewModels.SupplyCreateViewModel) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:30:42.100 +07:00 [INF] Executed DbCommand (41ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (DbType = DateTime2), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Int32), @p5='?' (Size = 100), @p6='?' (DbType = Int32), @p7='?' (Size = 100), @p8='?' (DbType = Int32), @p9='?' (Size = 30), @p10='?' (Precision = 18) (Scale = 2) (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Supplies] ([CreatedAt], [DeletedAt], [IsDeleted], [LastUpdatedAt], [MinStock], [Name], [Quantity], [Supplier], [SupplyCategoryId], [SupplyCode], [UnitPrice])
+OUTPUT INSERTED.[Id], INSERTED.[RowVersion]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-07-12 00:30:42.174 +07:00 [INF] Supply created: 1
+2026-07-12 00:30:42.178 +07:00 [INF] Executing RedirectResult, redirecting to /Supplies.
+2026-07-12 00:30:42.183 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc) in 356.3452ms
+2026-07-12 00:30:42.187 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Create (MedicalSupplies.Mvc)'
+2026-07-12 00:30:42.190 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5188/Supplies/Create - 302 0 null 371.085ms
+2026-07-12 00:30:42.197 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies - null null
+2026-07-12 00:30:42.202 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:30:42.204 +07:00 [INF] Route matched with {action = "Index", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:30:42.215 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 00:30:42.219 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 00:30:42.223 +07:00 [INF] Executed ViewResult - view Index executed in 4.3738ms.
+2026-07-12 00:30:42.225 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc) in 17.8268ms
+2026-07-12 00:30:42.227 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 00:30:42.228 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies - 200 null text/html; charset=utf-8 30.9917ms
+2026-07-12 00:30:42.231 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - null null
+2026-07-12 00:30:42.235 +07:00 [INF] The file /css/site.css was not modified
+2026-07-12 00:30:42.236 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - 304 null text/css 4.6755ms
+2026-07-12 00:30:46.213 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Delete/11 - null null
+2026-07-12 00:30:46.219 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Delete (MedicalSupplies.Mvc)'
+2026-07-12 00:30:46.232 +07:00 [INF] Route matched with {action = "Delete", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(Int32) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:30:46.264 +07:00 [INF] Executed DbCommand (12ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit) AND [s].[Id] = @id
+2026-07-12 00:30:46.290 +07:00 [INF] Executing ViewResult, running view Delete.
+2026-07-12 00:30:46.310 +07:00 [INF] Executed ViewResult - view Delete executed in 21.8788ms.
+2026-07-12 00:30:46.313 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Delete (MedicalSupplies.Mvc) in 78.8075ms
+2026-07-12 00:30:46.315 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Delete (MedicalSupplies.Mvc)'
+2026-07-12 00:30:46.316 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Delete/11 - 200 null text/html; charset=utf-8 103.1819ms
+2026-07-12 00:30:48.090 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5188/Supplies/DeleteConfirmed - application/x-www-form-urlencoded 214
+2026-07-12 00:30:48.093 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.DeleteConfirmed (MedicalSupplies.Mvc)'
+2026-07-12 00:30:48.102 +07:00 [INF] Route matched with {action = "DeleteConfirmed", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteConfirmed(Int32, System.String) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:30:48.113 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit) AND [s].[Id] = @id
+2026-07-12 00:30:48.154 +07:00 [INF] Executed DbCommand (18ms) [Parameters=[@p11='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (DbType = DateTime2), @p2='?' (DbType = Boolean), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Int32), @p5='?' (Size = 100), @p6='?' (DbType = Int32), @p12='?' (Size = 8) (DbType = Binary), @p7='?' (Size = 100), @p8='?' (DbType = Int32), @p9='?' (Size = 30), @p10='?' (Precision = 18) (Scale = 2) (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Supplies] SET [CreatedAt] = @p0, [DeletedAt] = @p1, [IsDeleted] = @p2, [LastUpdatedAt] = @p3, [MinStock] = @p4, [Name] = @p5, [Quantity] = @p6, [Supplier] = @p7, [SupplyCategoryId] = @p8, [SupplyCode] = @p9, [UnitPrice] = @p10
+OUTPUT INSERTED.[RowVersion]
+WHERE [Id] = @p11 AND [RowVersion] = @p12;
+2026-07-12 00:30:48.161 +07:00 [INF] Executing RedirectResult, redirecting to /Supplies/Trash.
+2026-07-12 00:30:48.163 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.DeleteConfirmed (MedicalSupplies.Mvc) in 59.635ms
+2026-07-12 00:30:48.165 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.DeleteConfirmed (MedicalSupplies.Mvc)'
+2026-07-12 00:30:48.166 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5188/Supplies/DeleteConfirmed - 302 0 null 75.7722ms
+2026-07-12 00:30:48.170 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Trash - null null
+2026-07-12 00:30:48.173 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Trash (MedicalSupplies.Mvc)'
+2026-07-12 00:30:48.174 +07:00 [INF] Route matched with {action = "Trash", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Trash() on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 00:30:48.183 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(1 AS bit)
+2026-07-12 00:30:48.188 +07:00 [INF] Executing ViewResult, running view Trash.
+2026-07-12 00:30:48.199 +07:00 [INF] Executed ViewResult - view Trash executed in 10.9214ms.
+2026-07-12 00:30:48.201 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Trash (MedicalSupplies.Mvc) in 25.0633ms
+2026-07-12 00:30:48.202 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Trash (MedicalSupplies.Mvc)'
+2026-07-12 00:30:48.204 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Trash - 200 null text/html; charset=utf-8 34.4591ms
+2026-07-12 00:37:01.377 +07:00 [INF] Application is shutting down...
+2026-07-12 22:26:46.843 +07:00 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-12 22:26:48.145 +07:00 [WRN] Entity 'Supply' has a global query filter defined and is the required end of a relationship with the entity 'IssueItem'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-12 22:26:56.209 +07:00 [INF] Executed DbCommand (333ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 22:26:56.453 +07:00 [INF] Executed DbCommand (17ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 22:26:56.465 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 22:26:56.562 +07:00 [INF] Executed DbCommand (31ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 22:26:56.716 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 22:26:56.729 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 22:26:57.539 +07:00 [INF] Now listening on: http://localhost:5188
+2026-07-12 22:26:57.546 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-12 22:26:57.549 +07:00 [INF] Hosting environment: Development
+2026-07-12 22:26:57.551 +07:00 [INF] Content root path: C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc
+2026-07-12 22:26:57.813 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Trash - null null
+2026-07-12 22:26:57.838 +07:00 [WRN] Failed to determine the https port for redirect.
+2026-07-12 22:26:58.026 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-07-12 22:26:58.053 +07:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-07-12 22:26:58.074 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Trash - 302 0 null 271.6337ms
+2026-07-12 22:26:58.109 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Login?ReturnUrl=%2FSupplies%2FTrash - null null
+2026-07-12 22:26:58.150 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 22:26:58.219 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 22:26:58.368 +07:00 [INF] Executing ViewResult, running view Login.
+2026-07-12 22:26:58.892 +07:00 [INF] Executed ViewResult - view Login executed in 527.9698ms.
+2026-07-12 22:26:58.901 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 668.5798ms
+2026-07-12 22:26:58.907 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 22:26:58.920 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - null null
+2026-07-12 22:26:58.930 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Login?ReturnUrl=%2FSupplies%2FTrash - 200 null text/html; charset=utf-8 819.7915ms
+2026-07-12 22:26:58.971 +07:00 [INF] The file /css/site.css was not modified
+2026-07-12 22:26:58.980 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/css/site.css?v=XxV3Uz4BXcZHgEN6H0S7bBMA1GqMFZzuqpceBDbk62U - 304 null text/css 60.0012ms
+2026-07-12 22:27:04.874 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 22:27:04.882 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 22:27:04.888 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 22:27:04.893 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 22:27:04.910 +07:00 [INF] Executed ViewResult - view Index executed in 18.3008ms.
+2026-07-12 22:27:04.912 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 21.7737ms
+2026-07-12 22:27:04.914 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 22:27:04.917 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 42.7256ms
+2026-07-12 22:27:08.712 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Stats - null null
+2026-07-12 22:27:08.739 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc)'
+2026-07-12 22:27:08.752 +07:00 [INF] Route matched with {action = "Stats", controller = "Supplies"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Stats() on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 22:27:09.427 +07:00 [INF] Executed DbCommand (40ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 22:27:09.492 +07:00 [INF] Executing ViewResult, running view Stats.
+2026-07-12 22:27:09.531 +07:00 [INF] Executed ViewResult - view Stats executed in 41.7803ms.
+2026-07-12 22:27:09.536 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc) in 764.489ms
+2026-07-12 22:27:09.541 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Stats (MedicalSupplies.Mvc)'
+2026-07-12 22:27:09.559 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Stats - 200 null text/html; charset=utf-8 846.8831ms
+2026-07-12 22:27:19.218 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Create - null null
+2026-07-12 22:27:19.243 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|Staff)
+2026-07-12 22:27:19.251 +07:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-07-12 22:27:19.267 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Create - 302 0 null 48.4855ms
+2026-07-12 22:27:19.288 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/Login?ReturnUrl=%2FSupplies%2FCreate - null null
+2026-07-12 22:27:19.310 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 22:27:19.315 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 22:27:19.381 +07:00 [INF] Executing ViewResult, running view Login.
+2026-07-12 22:27:19.424 +07:00 [INF] Executed ViewResult - view Login executed in 43.9336ms.
+2026-07-12 22:27:19.437 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 116.4459ms
+2026-07-12 22:27:19.450 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 22:27:19.457 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/Login?ReturnUrl=%2FSupplies%2FCreate - 200 null text/html; charset=utf-8 168.5677ms
+2026-07-12 22:27:55.521 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5188/Account/Login - application/x-www-form-urlencoded 300
+2026-07-12 22:27:55.533 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 22:27:55.592 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MedicalSupplies.Mvc.ViewModels.Account.LoginViewModel, System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 22:27:55.836 +07:00 [INF] Executed DbCommand (14ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-07-12 22:27:56.265 +07:00 [INF] Executing ViewResult, running view Login.
+2026-07-12 22:27:56.273 +07:00 [INF] Executed ViewResult - view Login executed in 8.2367ms.
+2026-07-12 22:27:56.279 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 679.0035ms
+2026-07-12 22:27:56.284 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 22:27:56.290 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5188/Account/Login - 200 null text/html; charset=utf-8 769.0911ms
+2026-07-12 22:28:09.039 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5188/Account/Login - application/x-www-form-urlencoded 293
+2026-07-12 22:28:09.053 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 22:28:09.059 +07:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MedicalSupplies.Mvc.ViewModels.Account.LoginViewModel, System.String) on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 22:28:09.082 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-07-12 22:28:09.527 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[@user_Id='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id], [a].[ClaimType], [a].[ClaimValue], [a].[UserId]
+FROM [AspNetUserClaims] AS [a]
+WHERE [a].[UserId] = @user_Id
+2026-07-12 22:28:09.609 +07:00 [INF] Executed DbCommand (13ms) [Parameters=[@userId='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @userId
+2026-07-12 22:28:09.631 +07:00 [INF] Executed DbCommand (8ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 22:28:09.673 +07:00 [INF] Executed DbCommand (8ms) [Parameters=[@role_Id='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[ClaimType], [a].[ClaimValue]
+FROM [AspNetRoleClaims] AS [a]
+WHERE [a].[RoleId] = @role_Id
+2026-07-12 22:28:09.705 +07:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2026-07-12 22:28:09.718 +07:00 [INF] Executing LocalRedirectResult, redirecting to /Supplies/Create.
+2026-07-12 22:28:09.722 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc) in 655.6705ms
+2026-07-12 22:28:09.727 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.Login (MedicalSupplies.Mvc)'
+2026-07-12 22:28:09.731 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5188/Account/Login - 302 0 null 691.8283ms
+2026-07-12 22:28:09.742 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Create - null null
+2026-07-12 22:28:09.768 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|Staff)
+2026-07-12 22:28:09.776 +07:00 [INF] AuthenticationScheme: Identity.Application was forbidden.
+2026-07-12 22:28:09.781 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Create - 302 0 null 38.1394ms
+2026-07-12 22:28:09.791 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/AccessDenied?ReturnUrl=%2FSupplies%2FCreate - null null
+2026-07-12 22:28:09.805 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc)'
+2026-07-12 22:28:09.814 +07:00 [INF] Route matched with {action = "AccessDenied", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AccessDenied() on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 22:28:09.825 +07:00 [INF] Executing ViewResult, running view AccessDenied.
+2026-07-12 22:28:09.868 +07:00 [INF] Executed ViewResult - view AccessDenied executed in 44.9692ms.
+2026-07-12 22:28:09.873 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc) in 51.053ms
+2026-07-12 22:28:09.878 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc)'
+2026-07-12 22:28:09.882 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/AccessDenied?ReturnUrl=%2FSupplies%2FCreate - 200 null text/html; charset=utf-8 90.7426ms
+2026-07-12 22:28:45.083 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 22:28:45.106 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 22:28:45.110 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 22:28:45.119 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 22:28:45.128 +07:00 [INF] Executed ViewResult - view Index executed in 9.4638ms.
+2026-07-12 22:28:45.137 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 18.3565ms
+2026-07-12 22:28:45.151 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 22:28:45.158 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 74.7469ms
+2026-07-12 22:36:01.196 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 22:36:01.211 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 22:36:01.216 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 22:36:01.226 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 22:36:01.233 +07:00 [INF] Executed ViewResult - view Index executed in 7.727ms.
+2026-07-12 22:36:01.239 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 13.7578ms
+2026-07-12 22:36:01.270 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 22:36:01.279 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 82.7599ms
+2026-07-12 22:36:11.060 +07:00 [INF] Application is shutting down...
+2026-07-12 22:36:28.842 +07:00 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-12 22:36:29.630 +07:00 [WRN] Entity 'Supply' has a global query filter defined and is the required end of a relationship with the entity 'IssueItem'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-12 22:36:30.723 +07:00 [INF] Executed DbCommand (77ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 22:36:30.863 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 22:36:30.866 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-07-12 22:36:30.892 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 22:36:30.943 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 22:36:30.948 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FullName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-07-12 22:36:31.036 +07:00 [INF] Now listening on: http://localhost:5188
+2026-07-12 22:36:31.040 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-12 22:36:31.041 +07:00 [INF] Hosting environment: Development
+2026-07-12 22:36:31.043 +07:00 [INF] Content root path: C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc
+2026-07-12 22:36:37.331 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/ - null null
+2026-07-12 22:36:37.359 +07:00 [WRN] Failed to determine the https port for redirect.
+2026-07-12 22:36:37.564 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 22:36:37.596 +07:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller MedicalSupplies.Mvc.Controllers.HomeController (MedicalSupplies.Mvc).
+2026-07-12 22:36:37.660 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 22:36:37.856 +07:00 [INF] Executed ViewResult - view Index executed in 220.9768ms.
+2026-07-12 22:36:37.862 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/css/site.css?v=9YnAFjgp5IDuJoyABAfMJ4jH9HySqNXrFrPaxhFYYUs - null null
+2026-07-12 22:36:37.867 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc) in 259.7107ms
+2026-07-12 22:36:37.871 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.HomeController.Index (MedicalSupplies.Mvc)'
+2026-07-12 22:36:37.879 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/ - 200 null text/html; charset=utf-8 554.1477ms
+2026-07-12 22:36:37.886 +07:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\ASUS\Downloads\API_ASPNET\MedicalSupplies.Mvc\wwwroot\css\site.css'
+2026-07-12 22:36:37.889 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/css/site.css?v=9YnAFjgp5IDuJoyABAfMJ4jH9HySqNXrFrPaxhFYYUs - 200 8281 text/css 26.6973ms
+2026-07-12 22:36:56.256 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies - null null
+2026-07-12 22:36:56.309 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 22:36:56.392 +07:00 [INF] Route matched with {action = "Index", controller = "Supplies"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.Nullable`1[System.Int32], System.Nullable`1[System.Decimal], System.Nullable`1[System.Decimal]) on controller MedicalSupplies.Mvc.Controllers.SuppliesController (MedicalSupplies.Mvc).
+2026-07-12 22:36:56.859 +07:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[LastUpdatedAt], [s].[MinStock], [s].[Name], [s].[Quantity], [s].[RowVersion], [s].[Supplier], [s].[SupplyCategoryId], [s].[SupplyCode], [s].[UnitPrice], [s0].[Id], [s0].[Name]
+FROM [Supplies] AS [s]
+INNER JOIN [SupplyCategories] AS [s0] ON [s].[SupplyCategoryId] = [s0].[Id]
+WHERE [s].[IsDeleted] = CAST(0 AS bit)
+2026-07-12 22:36:56.894 +07:00 [INF] Executing ViewResult, running view Index.
+2026-07-12 22:36:56.940 +07:00 [INF] Executed ViewResult - view Index executed in 48.0026ms.
+2026-07-12 22:36:56.946 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc) in 545.1318ms
+2026-07-12 22:36:56.955 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/css/site.css?v=9YnAFjgp5IDuJoyABAfMJ4jH9HySqNXrFrPaxhFYYUs - null null
+2026-07-12 22:36:56.955 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.SuppliesController.Index (MedicalSupplies.Mvc)'
+2026-07-12 22:36:56.966 +07:00 [INF] The file /css/site.css was not modified
+2026-07-12 22:36:56.973 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/css/site.css?v=9YnAFjgp5IDuJoyABAfMJ4jH9HySqNXrFrPaxhFYYUs - 304 null text/css 17.6747ms
+2026-07-12 22:36:56.979 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies - 200 null text/html; charset=utf-8 722.9005ms
+2026-07-12 22:37:00.279 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Supplies/Edit/1 - null null
+2026-07-12 22:37:00.348 +07:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|Staff)
+2026-07-12 22:37:00.356 +07:00 [INF] AuthenticationScheme: Identity.Application was forbidden.
+2026-07-12 22:37:00.359 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Supplies/Edit/1 - 302 0 null 80.2003ms
+2026-07-12 22:37:00.364 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5188/Account/AccessDenied?ReturnUrl=%2FSupplies%2FEdit%2F1 - null null
+2026-07-12 22:37:00.371 +07:00 [INF] Executing endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc)'
+2026-07-12 22:37:00.375 +07:00 [INF] Route matched with {action = "AccessDenied", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AccessDenied() on controller MedicalSupplies.Mvc.Controllers.AccountController (MedicalSupplies.Mvc).
+2026-07-12 22:37:00.381 +07:00 [INF] Executing ViewResult, running view AccessDenied.
+2026-07-12 22:37:00.400 +07:00 [INF] Executed ViewResult - view AccessDenied executed in 20.0138ms.
+2026-07-12 22:37:00.404 +07:00 [INF] Executed action MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc) in 25.4417ms
+2026-07-12 22:37:00.409 +07:00 [INF] Executed endpoint 'MedicalSupplies.Mvc.Controllers.AccountController.AccessDenied (MedicalSupplies.Mvc)'
+2026-07-12 22:37:00.411 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5188/Account/AccessDenied?ReturnUrl=%2FSupplies%2FEdit%2F1 - 200 null text/html; charset=utf-8 47.1978ms
+2026-07-12 23:09:33.778 +07:00 [INF] Application is shutting down...

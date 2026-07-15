@@ -40,15 +40,22 @@
                             @(item.DeletedAt?.ToString("dd/MM/yyyy HH:mm") ?? "-")
                         </td>
                         <td>
-                            <form asp-action="Restore" asp-route-id="@item.Id" method="post">
-                                @* Bổ sung token bảo mật *@
-                                @Html.AntiForgeryToken()
-                                
-                                <button type="submit" class="btn btn-success btn-sm" 
-                                        onclick="return confirm('Bạn có chắc chắn muốn khôi phục vật tư này?');">
-                                    <i class="fas fa-trash-restore"></i> Khôi phục
-                                </button>
-                            </form>
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <form asp-action="Restore"
+                                    asp-route-id="@item.Id"
+                                    method="post">
+
+                                    @Html.AntiForgeryToken()
+
+                                    <button type="submit"
+                                            class="btn btn-success btn-sm"
+                                            onclick="return confirm('Bạn có chắc chắn muốn khôi phục vật tư này?');">
+                                        Khôi phục
+                                    </button>
+
+                                </form>
+                            }
                         </td>
                     </tr>
                 }

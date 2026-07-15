@@ -1,0 +1,82 @@
+@model MedicalSupplies.Mvc.ViewModels.SecurityDashboardViewModel
+
+@{
+    ViewData["Title"] = "Security Dashboard";
+}
+
+<h2>Security Dashboard</h2>
+
+<div class="row mb-4">
+
+    <div class="col-md-4">
+
+        <div class="alert alert-primary">
+
+            <h4>@Model.TotalLogs</h4>
+
+            Tổng log
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="alert alert-warning">
+
+            <h4>@Model.TotalWarnings</h4>
+
+            Warning
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="alert alert-danger">
+
+            <h4>@Model.TotalErrors</h4>
+
+            Error
+
+        </div>
+
+    </div>
+
+</div>
+
+<table class="table table-bordered table-striped">
+
+    <thead>
+
+        <tr>
+
+            <th>Time</th>
+
+            <th>Level</th>
+
+            <th>Message</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+@foreach(var log in Model.Logs)
+{
+    <tr>
+
+        <td>@log.Time</td>
+
+        <td>@log.Level</td>
+
+        <td>@log.Message</td>
+
+    </tr>
+}
+
+    </tbody>
+
+</table>

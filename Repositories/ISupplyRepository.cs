@@ -24,4 +24,6 @@ public interface ISupplyRepository
     Task DeleteAsync(Supply supply);
 
     Task<List<Supply>> GetDeletedAsync();
+
+    Task<List<Supply>> GetLowStockAsync();
 }

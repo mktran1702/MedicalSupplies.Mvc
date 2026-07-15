@@ -36,6 +36,8 @@ public interface ISupplyService
             decimal? minPrice,
             decimal? maxPrice);
 
+    Task<List<SupplyListItemViewModel>> GetLowStockAsync();
+
     Task<SupplyDetailViewModel?>
         GetByIdAsync(int id);
 
@@ -56,4 +58,8 @@ public interface ISupplyService
     Task<bool> RestoreAsync(int id);
 
     Task<bool> AdjustQuantityAsync(SupplyAdjustQuantityViewModel model);
+
+    Task<SupplyImageViewModel?> GetImageModelAsync(int id);
+
+    Task<bool> ReplaceImageAsync(int id, IFormFile file);
 }

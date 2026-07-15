@@ -1,0 +1,100 @@
+@model MedicalSupplies.Mvc.ViewModels.SupplyImageViewModel
+
+@{
+    ViewData["Title"] = "Thay ảnh vật tư";
+}
+
+<h2>Thay ảnh vật tư</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["SuccessMessage"]
+    </div>
+}
+
+<form asp-action="ReplaceImage"
+      method="post"
+      enctype="multipart/form-data">
+
+    @Html.AntiForgeryToken()
+
+    <input asp-for="Id" type="hidden" />
+
+    <div asp-validation-summary="All"
+         class="text-danger mb-3">
+    </div>
+
+    <div class="mb-3">
+
+        <label class="form-label">
+            Tên vật tư
+        </label>
+
+        <input class="form-control"
+               value="@Model.Name"
+               readonly />
+
+    </div>
+
+    <div class="mb-4">
+
+        <label class="form-label">
+            Ảnh hiện tại
+        </label>
+
+        <br />
+
+        @if (!string.IsNullOrWhiteSpace(Model.CurrentImage))
+        {
+            <img src="@Model.CurrentImage"
+                 class="img-thumbnail"
+                 style="max-width:250px;" />
+        }
+        else
+        {
+            <div class="alert alert-warning">
+                Chưa có ảnh.
+            </div>
+        }
+
+    </div>
+
+    <div class="mb-4">
+
+        <label asp-for="ImageFile"
+               class="form-label">
+        </label>
+
+        <input asp-for="ImageFile"
+               class="form-control"
+               type="file"
+               accept=".jpg,.jpeg,.png,.webp" />
+
+        <span asp-validation-for="ImageFile"
+              class="text-danger">
+        </span>
+
+    </div>
+
+    <button class="btn btn-primary"
+            type="submit">
+
+        Upload
+
+    </button>
+
+    <a asp-action="Detail"
+       asp-route-id="@Model.Id"
+       class="btn btn-secondary">
+
+        Hủy
+
+    </a>
+
+</form>
+
+@section Scripts
+{
+    <partial name="_ValidationScriptsPartial" />
+}

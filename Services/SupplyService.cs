@@ -9,11 +9,16 @@ namespace MedicalSupplies.Mvc.Services;
 public class SupplyService : ISupplyService
 {
     private readonly ISupplyRepository _repository;
+    private readonly IFileUploadService _uploadService;
     private readonly AppSettings _settings;
 
-    public SupplyService(ISupplyRepository repository, IOptions<AppSettings> options)
+    public SupplyService(
+        ISupplyRepository repository,
+        IFileUploadService uploadService,
+        IOptions<AppSettings> options)
     {
         _repository = repository;
+        _uploadService = uploadService;
         _settings = options.Value;
     }
 
@@ -117,6 +122,16 @@ public class SupplyService : ISupplyService
     {
         var list = await _repository.FilterAsync(categoryId, minPrice, maxPrice);
         return list.Select(MapToList).ToList();
+    }
+
+    public async Task<List<SupplyListItemViewModel>> GetLowStockAsync()
+    {
+        var list = await _repository.GetLowStockAsync();
+
+        return list
+            .Select(MapToList)
+            .OrderBy(x => x.Quantity)
+            .ToList();
     }
 
     public async Task<SupplyDetailViewModel?> GetByIdAsync(int id)
@@ -265,6 +280,45 @@ public class SupplyService : ISupplyService
 
         return true;
     }
+    // ==========================================
+    // IMAGE
+    // ==========================================
+
+    public async Task<SupplyImageViewModel?> GetImageModelAsync(int id)
+    {
+        var supply = await _repository.GetByIdAsync(id);
+
+        if (supply == null)
+            return null;
+
+        return new SupplyImageViewModel
+        {
+            Id = supply.Id,
+            Name = supply.Name,
+            CurrentImage = supply.ImagePath
+        };
+    }
+
+    public async Task<bool> ReplaceImageAsync(
+        int id,
+        IFormFile file)
+    {
+        var supply = await _repository.GetByIdAsync(id);
+
+        if (supply == null)
+            return false;
+
+        var imagePath =
+            await _uploadService.UploadSupplyImageAsync(file);
+
+        supply.ImagePath = imagePath;
+        supply.LastUpdatedAt = DateTime.Now;
+
+        await _repository.UpdateAsync(supply);
+        await _repository.SaveChangesAsync();
+
+        return true;
+    }
 
     // =========================
     // MAPPERS
@@ -291,6 +345,7 @@ public class SupplyService : ISupplyService
         UnitPrice = s.UnitPrice,
         Quantity = s.Quantity,
         MinStock = s.MinStock,
-        LastUpdatedAt = s.LastUpdatedAt
+        LastUpdatedAt = s.LastUpdatedAt,
+        ImagePath = s.ImagePath
     };
 }

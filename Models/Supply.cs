@@ -18,6 +18,9 @@ public class Supply
     [StringLength(100)]
     public string Supplier { get; set; } = string.Empty;
 
+    [MaxLength(255)]
+    public string? ImagePath { get; set; }
+
     [Range(0.01, 100000000)]
     public decimal UnitPrice { get; set; }
 

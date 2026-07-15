@@ -1,0 +1,162 @@
+@model List<MedicalSupplies.Mvc.ViewModels.SupplyListItemViewModel>
+
+@{
+    ViewData["Title"] = "Low Stock Dashboard";
+}
+
+<div class="page-header d-flex justify-content-between align-items-center mb-4">
+
+    <div>
+        <h2 class="page-title">
+            Low Stock Dashboard
+        </h2>
+
+        <p class="text-muted">
+            Danh sách vật tư cần nhập thêm.
+        </p>
+    </div>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+        Quay lại
+    </a>
+
+</div>
+
+<div class="alert alert-warning">
+
+    <strong>
+        Tổng vật tư sắp hết:
+    </strong>
+
+    <span class="badge bg-danger">
+
+        @Model.Count
+
+    </span>
+
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-success">
+
+        <i class="bi bi-check-circle-fill"></i>
+
+        Kho hiện không có vật tư nào dưới mức tồn tối thiểu.
+
+    </div>
+}
+else
+{
+    <table class="table table-hover table-bordered align-middle">
+
+        <thead class="table-dark">
+
+            <tr>
+
+                <th>SKU</th>
+
+                <th>Tên vật tư</th>
+
+                <th>Danh mục</th>
+
+                <th>Tồn kho</th>
+
+                <th>Mức tối thiểu</th>
+
+                <th>Trạng thái</th>
+
+                <th></th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+
+                <td>
+
+                    @item.Sku
+
+                </td>
+
+                <td>
+
+                    @item.Name
+
+                </td>
+
+                <td>
+
+                    @item.Category
+
+                </td>
+
+                <td>
+
+                    <span class="badge bg-danger">
+
+                        @item.Quantity
+
+                    </span>
+
+                </td>
+
+                <td>
+
+                    @item.MinStock
+
+                </td>
+
+                <td>
+
+                    @if (item.Quantity == 0)
+                    {
+                        <span class="badge bg-dark">
+                            Hết hàng
+                        </span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-warning text-dark">
+                            Cần nhập thêm
+                        </span>
+                    }
+
+                </td>
+
+                <td>
+
+                    <a asp-action="Detail"
+                       asp-route-id="@item.Id"
+                       class="btn btn-sm btn-info">
+
+                        Chi tiết
+
+                    </a>
+
+                    @if (User.IsInRole("Admin") || User.IsInRole("Staff"))
+                    {
+                        <a asp-action="AdjustStock"
+                           asp-route-id="@item.Id"
+                           class="btn btn-sm btn-warning">
+
+                            Cập nhật kho
+
+                        </a>
+                    }
+
+                </td>
+
+            </tr>
+        }
+
+        </tbody>
+
+    </table>
+}
